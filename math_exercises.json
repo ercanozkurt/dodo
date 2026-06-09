@@ -1,0 +1,385 @@
+[
+  {
+    "id": "m2_01", "gradeLevel": 2, "category": "Toplama işlemleri",
+    "questionText": "24 + 15 = ?",
+    "options": ["37", "38", "39", "40"], "correctOptionIndex": 2,
+    "hint": "Önce birler basamağını topla: 4 + 5 = 9.",
+    "explanation": "24 + 15 = 39. Onlar 20+10=30, birler 4+5=9, toplam 39.",
+    "difficulty": "kolay", "points": 5
+  },
+  {
+    "id": "m2_02", "gradeLevel": 2, "category": "Toplama işlemleri",
+    "questionText": "8 + 7 = ?",
+    "options": ["13", "14", "15", "16"], "correctOptionIndex": 2,
+    "hint": "8'in üzerine 7 ekle: 8, 9, 10, 11, 12, 13, 14, 15.",
+    "explanation": "8 + 7 = 15.",
+    "difficulty": "kolay", "points": 5
+  },
+  {
+    "id": "m2_03", "gradeLevel": 2, "category": "Çıkarma işlemleri",
+    "questionText": "30 - 12 = ?",
+    "options": ["16", "17", "18", "19"], "correctOptionIndex": 2,
+    "hint": "Önce 30'dan 10 çıkar, sonra 2 daha çıkar.",
+    "explanation": "30 - 12 = 18.",
+    "difficulty": "kolay", "points": 5
+  },
+  {
+    "id": "m2_04", "gradeLevel": 2, "category": "Çıkarma işlemleri",
+    "questionText": "45 - 20 = ?",
+    "options": ["22", "25", "28", "30"], "correctOptionIndex": 1,
+    "hint": "Onlar basamağından 2 onluk çıkar.",
+    "explanation": "45 - 20 = 25.",
+    "difficulty": "kolay", "points": 5
+  },
+  {
+    "id": "m2_05", "gradeLevel": 2, "category": "Eksik sayıyı bulma",
+    "questionText": "7 + ? = 12",
+    "options": ["3", "4", "5", "6"], "correctOptionIndex": 2,
+    "hint": "12'den 7 çıkarırsan eksik sayıyı bulursun.",
+    "explanation": "12 - 7 = 5 olduğu için eksik sayı 5'tir.",
+    "difficulty": "orta", "points": 8
+  },
+  {
+    "id": "m2_06", "gradeLevel": 2, "category": "Eksik sayıyı bulma",
+    "questionText": "? - 4 = 10",
+    "options": ["12", "13", "14", "15"], "correctOptionIndex": 2,
+    "hint": "10'a 4 eklersen eksik sayıyı bulursun.",
+    "explanation": "10 + 4 = 14 olduğu için eksik sayı 14'tür.",
+    "difficulty": "orta", "points": 8
+  },
+  {
+    "id": "m2_07", "gradeLevel": 2, "category": "Basit problemler",
+    "questionText": "Ali'nin 12 bilyesi vardı. 5 bilye daha aldı. Ali'nin kaç bilyesi oldu?",
+    "options": ["15", "16", "17", "18"], "correctOptionIndex": 2,
+    "hint": "Daha aldığı için toplama yapmalısın: 12 + 5.",
+    "explanation": "12 + 5 = 17 bilye.",
+    "difficulty": "orta", "points": 8
+  },
+  {
+    "id": "m2_08", "gradeLevel": 2, "category": "Basit problemler",
+    "questionText": "Bir sepette 20 elma vardı. 8 tanesi yendi. Kaç elma kaldı?",
+    "options": ["10", "11", "12", "13"], "correctOptionIndex": 2,
+    "hint": "Yendiği için çıkarma yapmalısın: 20 - 8.",
+    "explanation": "20 - 8 = 12 elma kaldı.",
+    "difficulty": "orta", "points": 8
+  },
+  {
+    "id": "m2_09", "gradeLevel": 2, "category": "Sayıları karşılaştırma",
+    "questionText": "45 ile 54 sayılarından hangisi daha büyüktür?",
+    "options": ["45", "54", "İkisi eşit", "Karşılaştırılamaz"], "correctOptionIndex": 1,
+    "hint": "Onlar basamağına bak: 4 mü büyük, 5 mi?",
+    "explanation": "54'ün onlar basamağı 5, 45'in ise 4 olduğu için 54 daha büyüktür.",
+    "difficulty": "kolay", "points": 5
+  },
+  {
+    "id": "m2_10", "gradeLevel": 2, "category": "Sayıları karşılaştırma",
+    "questionText": "30 ? 13 ifadesinde boşluğa hangi işaret gelmelidir?",
+    "options": [">", "<", "=", "+"], "correctOptionIndex": 0,
+    "hint": "30 sayısı 13'ten büyük mü küçük mü?",
+    "explanation": "30, 13'ten büyüktür. Bu yüzden 30 > 13 olur.",
+    "difficulty": "orta", "points": 8
+  },
+  {
+    "id": "m2_11", "gradeLevel": 2, "category": "Geometrik şekiller",
+    "questionText": "Üç kenarı olan şekil hangisidir?",
+    "options": ["Kare", "Üçgen", "Daire", "Dikdörtgen"], "correctOptionIndex": 1,
+    "hint": "Adında 'üç' geçen şekli düşün.",
+    "explanation": "Üçgenin üç kenarı vardır.",
+    "difficulty": "kolay", "points": 5
+  },
+  {
+    "id": "m2_12", "gradeLevel": 2, "category": "Geometrik şekiller",
+    "questionText": "Dairenin kaç köşesi vardır?",
+    "options": ["0", "1", "3", "4"], "correctOptionIndex": 0,
+    "hint": "Daire yuvarlaktır, köşesi var mı?",
+    "explanation": "Daire yuvarlaktır ve hiç köşesi yoktur (0 köşe).",
+    "difficulty": "kolay", "points": 5
+  },
+  {
+    "id": "m2_13", "gradeLevel": 2, "category": "Geometrik şekiller",
+    "questionText": "Dört eşit kenarı olan şekil hangisidir?",
+    "options": ["Üçgen", "Kare", "Daire", "Beşgen"], "correctOptionIndex": 1,
+    "hint": "Tüm kenarları aynı uzunlukta olan dört kenarlı şekil.",
+    "explanation": "Karenin dört kenarı vardır ve hepsi eşit uzunluktadır.",
+    "difficulty": "orta", "points": 8
+  },
+  {
+    "id": "m2_14", "gradeLevel": 2, "category": "Örüntüler",
+    "questionText": "2, 4, 6, 8, ? Örüntüde sıradaki sayı nedir?",
+    "options": ["9", "10", "11", "12"], "correctOptionIndex": 1,
+    "hint": "Her sayı bir öncekinden 2 fazla.",
+    "explanation": "Örüntü 2'şer artıyor: 8 + 2 = 10.",
+    "difficulty": "kolay", "points": 5
+  },
+  {
+    "id": "m2_15", "gradeLevel": 2, "category": "Örüntüler",
+    "questionText": "5, 10, 15, ? Örüntüde sıradaki sayı nedir?",
+    "options": ["16", "18", "20", "25"], "correctOptionIndex": 2,
+    "hint": "Her sayı bir öncekinden 5 fazla.",
+    "explanation": "Örüntü 5'er artıyor: 15 + 5 = 20.",
+    "difficulty": "orta", "points": 8
+  },
+  {
+    "id": "m2_16", "gradeLevel": 2, "category": "Örüntüler",
+    "questionText": "A, B, A, B, ? Örüntüde sıradaki harf nedir?",
+    "options": ["A", "B", "C", "D"], "correctOptionIndex": 0,
+    "hint": "Harfler sırayla tekrar ediyor.",
+    "explanation": "Örüntü A, B şeklinde tekrar ediyor; B'den sonra A gelir.",
+    "difficulty": "kolay", "points": 5
+  },
+  {
+    "id": "m2_17", "gradeLevel": 2, "category": "Saat ve zaman bilgisi",
+    "questionText": "Bir saat tam 9'u gösteriyorsa yelkovan (uzun ibre) hangi sayıyı gösterir?",
+    "options": ["12", "6", "9", "3"], "correctOptionIndex": 0,
+    "hint": "Tam saatlerde uzun ibre hep aynı yeri gösterir.",
+    "explanation": "Tam saatlerde yelkovan 12'yi gösterir.",
+    "difficulty": "orta", "points": 8
+  },
+  {
+    "id": "m2_18", "gradeLevel": 2, "category": "Saat ve zaman bilgisi",
+    "questionText": "1 saat kaç dakikadır?",
+    "options": ["30", "45", "60", "90"], "correctOptionIndex": 2,
+    "hint": "Saatin üzerindeki dakikaları say.",
+    "explanation": "1 saat 60 dakikadır.",
+    "difficulty": "kolay", "points": 5
+  },
+  {
+    "id": "m2_19", "gradeLevel": 2, "category": "Saat ve zaman bilgisi",
+    "questionText": "Yarım saat kaç dakikadır?",
+    "options": ["15", "30", "45", "60"], "correctOptionIndex": 1,
+    "hint": "60 dakikanın yarısını bul.",
+    "explanation": "Yarım saat 30 dakikadır (60'ın yarısı).",
+    "difficulty": "kolay", "points": 5
+  },
+  {
+    "id": "m2_20", "gradeLevel": 2, "category": "Toplama işlemleri",
+    "questionText": "35 + 48 = ?",
+    "options": ["81", "82", "83", "84"], "correctOptionIndex": 2,
+    "hint": "Birler: 5+8=13, eldeyi onlara ekle.",
+    "explanation": "35 + 48 = 83.",
+    "difficulty": "zor", "points": 10
+  },
+
+  {
+    "id": "m3_01", "gradeLevel": 3, "category": "Üç basamaklı sayılar",
+    "questionText": "245 + 130 = ?",
+    "options": ["365", "370", "375", "380"], "correctOptionIndex": 2,
+    "hint": "Basamakları ayrı ayrı topla.",
+    "explanation": "245 + 130 = 375.",
+    "difficulty": "orta", "points": 8
+  },
+  {
+    "id": "m3_02", "gradeLevel": 3, "category": "Toplama ve çıkarma problemleri",
+    "questionText": "500 - 275 = ?",
+    "options": ["215", "225", "235", "245"], "correctOptionIndex": 1,
+    "hint": "500'den önce 200, sonra 75 çıkar.",
+    "explanation": "500 - 275 = 225.",
+    "difficulty": "orta", "points": 8
+  },
+  {
+    "id": "m3_03", "gradeLevel": 3, "category": "Çarpma işlemleri",
+    "questionText": "6 x 7 = ?",
+    "options": ["40", "42", "44", "48"], "correctOptionIndex": 1,
+    "hint": "6'yı 7 kez topla ya da çarpım tablosunu hatırla.",
+    "explanation": "6 x 7 = 42.",
+    "difficulty": "kolay", "points": 5
+  },
+  {
+    "id": "m3_04", "gradeLevel": 3, "category": "Çarpma işlemleri",
+    "questionText": "8 x 9 = ?",
+    "options": ["64", "72", "80", "81"], "correctOptionIndex": 1,
+    "hint": "9'un çarpım tablosunu düşün.",
+    "explanation": "8 x 9 = 72.",
+    "difficulty": "orta", "points": 8
+  },
+  {
+    "id": "m3_05", "gradeLevel": 3, "category": "Çarpma işlemleri",
+    "questionText": "4 x 25 = ?",
+    "options": ["75", "90", "100", "120"], "correctOptionIndex": 2,
+    "hint": "25'i 4 kez topla: 25, 50, 75, 100.",
+    "explanation": "4 x 25 = 100.",
+    "difficulty": "orta", "points": 8
+  },
+  {
+    "id": "m3_06", "gradeLevel": 3, "category": "Bölme mantığı",
+    "questionText": "24 ÷ 6 = ?",
+    "options": ["3", "4", "5", "6"], "correctOptionIndex": 1,
+    "hint": "24'ü 6'şarlı gruplara ayır.",
+    "explanation": "24 ÷ 6 = 4, çünkü 6 x 4 = 24.",
+    "difficulty": "kolay", "points": 5
+  },
+  {
+    "id": "m3_07", "gradeLevel": 3, "category": "Bölme mantığı",
+    "questionText": "36 ÷ 4 = ?",
+    "options": ["6", "8", "9", "12"], "correctOptionIndex": 2,
+    "hint": "Hangi sayı 4 ile çarpılınca 36 eder?",
+    "explanation": "36 ÷ 4 = 9, çünkü 4 x 9 = 36.",
+    "difficulty": "orta", "points": 8
+  },
+  {
+    "id": "m3_08", "gradeLevel": 3, "category": "Bölme mantığı",
+    "questionText": "20 şeker 5 çocuğa eşit paylaştırılırsa her çocuk kaç şeker alır?",
+    "options": ["3", "4", "5", "6"], "correctOptionIndex": 1,
+    "hint": "20'yi 5'e böl.",
+    "explanation": "20 ÷ 5 = 4, her çocuk 4 şeker alır.",
+    "difficulty": "orta", "points": 8
+  },
+  {
+    "id": "m3_09", "gradeLevel": 3, "category": "Toplama ve çıkarma problemleri",
+    "questionText": "Bir kitap 320 sayfadır. Elif 145 sayfa okudu. Kaç sayfa kaldı?",
+    "options": ["165", "175", "185", "195"], "correctOptionIndex": 1,
+    "hint": "Kalanı bulmak için çıkarma yap: 320 - 145.",
+    "explanation": "320 - 145 = 175 sayfa kaldı.",
+    "difficulty": "zor", "points": 10
+  },
+  {
+    "id": "m3_10", "gradeLevel": 3, "category": "Çarpma işlemleri",
+    "questionText": "Markette 3 paket var. Her pakette 12 kalem bulunuyor. Toplam kaç kalem vardır?",
+    "options": ["24", "30", "36", "48"], "correctOptionIndex": 2,
+    "hint": "Paket sayısını kalem sayısıyla çarp.",
+    "explanation": "3 x 12 = 36 kalem.",
+    "difficulty": "orta", "points": 8
+  },
+  {
+    "id": "m3_11", "gradeLevel": 3, "category": "Kesirlerin temelleri",
+    "questionText": "Bir pizza 4 eşit parçaya bölündü. Bir parça hangi kesirle gösterilir?",
+    "options": ["1/2", "1/3", "1/4", "1/5"], "correctOptionIndex": 2,
+    "hint": "Toplam parça sayısı paydaya yazılır.",
+    "explanation": "4 parçanın 1 tanesi 1/4 olarak gösterilir.",
+    "difficulty": "orta", "points": 8
+  },
+  {
+    "id": "m3_12", "gradeLevel": 3, "category": "Kesirlerin temelleri",
+    "questionText": "Yarım elma hangi kesirle gösterilir?",
+    "options": ["1/2", "1/4", "2/1", "1/3"], "correctOptionIndex": 0,
+    "hint": "Bütünün ikiye bölünmüş halini düşün.",
+    "explanation": "Yarım, bütünün ikiye bölünmüş bir parçasıdır: 1/2.",
+    "difficulty": "kolay", "points": 5
+  },
+  {
+    "id": "m3_13", "gradeLevel": 3, "category": "Kesirlerin temelleri",
+    "questionText": "Bir bütün 8 eşit parçaya ayrıldı. Bunun 3 parçası hangi kesirdir?",
+    "options": ["8/3", "3/8", "3/5", "5/8"], "correctOptionIndex": 1,
+    "hint": "Alınan parça paya, toplam parça paydaya yazılır.",
+    "explanation": "8 parçanın 3'ü 3/8 olarak gösterilir.",
+    "difficulty": "zor", "points": 10
+  },
+  {
+    "id": "m3_14", "gradeLevel": 3, "category": "Ölçme",
+    "questionText": "1 metre kaç santimetredir?",
+    "options": ["10", "50", "100", "1000"], "correctOptionIndex": 2,
+    "hint": "Metreyi santimetreye çevirirken 100 ile düşün.",
+    "explanation": "1 metre 100 santimetredir.",
+    "difficulty": "kolay", "points": 5
+  },
+  {
+    "id": "m3_15", "gradeLevel": 3, "category": "Ölçme",
+    "questionText": "1 kilogram kaç gramdır?",
+    "options": ["10", "100", "500", "1000"], "correctOptionIndex": 3,
+    "hint": "Kilogramı grama çevirirken 1000 ile düşün.",
+    "explanation": "1 kilogram 1000 gramdır.",
+    "difficulty": "orta", "points": 8
+  },
+  {
+    "id": "m3_16", "gradeLevel": 3, "category": "Para problemleri",
+    "questionText": "1 lira kaç kuruştur?",
+    "options": ["10", "50", "100", "200"], "correctOptionIndex": 2,
+    "hint": "Liranın bozuk para karşılığını düşün.",
+    "explanation": "1 lira 100 kuruştur.",
+    "difficulty": "kolay", "points": 5
+  },
+  {
+    "id": "m3_17", "gradeLevel": 3, "category": "Para problemleri",
+    "questionText": "Ayşe'nin 5 lirası vardı. 2 liraya bir kalem aldı. Kaç lirası kaldı?",
+    "options": ["2", "3", "4", "5"], "correctOptionIndex": 1,
+    "hint": "Harcadığı parayı çıkar: 5 - 2.",
+    "explanation": "5 - 2 = 3 lira kaldı.",
+    "difficulty": "kolay", "points": 5
+  },
+  {
+    "id": "m3_18", "gradeLevel": 3, "category": "Grafik ve tablo okuma",
+    "questionText": "Bir tabloda Pazartesi 3, Salı 5, Çarşamba 2 kitap okunmuştur. Toplam kaç kitap okunmuştur?",
+    "options": ["8", "9", "10", "11"], "correctOptionIndex": 2,
+    "hint": "Üç günün sayılarını topla.",
+    "explanation": "3 + 5 + 2 = 10 kitap okunmuştur.",
+    "difficulty": "orta", "points": 8
+  },
+  {
+    "id": "m3_19", "gradeLevel": 3, "category": "Geometri",
+    "questionText": "Bir küpün kaç yüzü vardır?",
+    "options": ["4", "6", "8", "12"], "correctOptionIndex": 1,
+    "hint": "Bir zarın yüzlerini düşün.",
+    "explanation": "Küpün 6 yüzü vardır (tıpkı bir zar gibi).",
+    "difficulty": "orta", "points": 8
+  },
+  {
+    "id": "m3_20", "gradeLevel": 3, "category": "Örüntüler",
+    "questionText": "3, 6, 9, 12, ? Örüntüde sıradaki sayı nedir?",
+    "options": ["13", "14", "15", "18"], "correctOptionIndex": 2,
+    "hint": "Her sayı bir öncekinden 3 fazla.",
+    "explanation": "Örüntü 3'er artıyor: 12 + 3 = 15.",
+    "difficulty": "orta", "points": 8
+  },
+
+  { "id": "m2_21", "gradeLevel": 2, "category": "Toplama işlemleri", "questionText": "17 + 6 = ?", "options": ["21", "22", "23", "24"], "correctOptionIndex": 2, "hint": "Önce 17'ye 3 ekle (20), sonra 3 daha.", "explanation": "17 + 6 = 23.", "difficulty": "kolay", "points": 5 },
+  { "id": "m2_22", "gradeLevel": 2, "category": "Toplama işlemleri", "questionText": "28 + 11 = ?", "options": ["37", "38", "39", "40"], "correctOptionIndex": 2, "hint": "Onlar ve birler basamağını ayrı topla.", "explanation": "28 + 11 = 39.", "difficulty": "orta", "points": 8 },
+  { "id": "m2_23", "gradeLevel": 2, "category": "Toplama işlemleri", "questionText": "40 + 35 = ?", "options": ["70", "72", "75", "78"], "correctOptionIndex": 2, "hint": "40 + 30 = 70, sonra 5 ekle.", "explanation": "40 + 35 = 75.", "difficulty": "orta", "points": 8 },
+  { "id": "m2_24", "gradeLevel": 2, "category": "Toplama işlemleri", "questionText": "9 + 9 = ?", "options": ["16", "17", "18", "19"], "correctOptionIndex": 2, "hint": "10 + 9 = 19, bir eksiği.", "explanation": "9 + 9 = 18.", "difficulty": "kolay", "points": 5 },
+  { "id": "m2_25", "gradeLevel": 2, "category": "Çıkarma işlemleri", "questionText": "25 - 9 = ?", "options": ["14", "15", "16", "17"], "correctOptionIndex": 2, "hint": "25'ten 10 çıkar, sonra 1 ekle.", "explanation": "25 - 9 = 16.", "difficulty": "orta", "points": 8 },
+  { "id": "m2_26", "gradeLevel": 2, "category": "Çıkarma işlemleri", "questionText": "50 - 25 = ?", "options": ["20", "25", "30", "35"], "correctOptionIndex": 1, "hint": "50'nin yarısı.", "explanation": "50 - 25 = 25.", "difficulty": "kolay", "points": 5 },
+  { "id": "m2_27", "gradeLevel": 2, "category": "Çıkarma işlemleri", "questionText": "18 - 7 = ?", "options": ["9", "10", "11", "12"], "correctOptionIndex": 2, "hint": "18'den 7 geri say.", "explanation": "18 - 7 = 11.", "difficulty": "kolay", "points": 5 },
+  { "id": "m2_28", "gradeLevel": 2, "category": "Çıkarma işlemleri", "questionText": "60 - 40 = ?", "options": ["10", "20", "30", "40"], "correctOptionIndex": 1, "hint": "Onlukları çıkar: 6 onluk - 4 onluk.", "explanation": "60 - 40 = 20.", "difficulty": "kolay", "points": 5 },
+  { "id": "m2_29", "gradeLevel": 2, "category": "Eksik sayıyı bulma", "questionText": "6 + ? = 14", "options": ["6", "7", "8", "9"], "correctOptionIndex": 2, "hint": "14 - 6 kaç eder?", "explanation": "14 - 6 = 8 olduğu için eksik sayı 8'dir.", "difficulty": "orta", "points": 8 },
+  { "id": "m2_30", "gradeLevel": 2, "category": "Eksik sayıyı bulma", "questionText": "? + 5 = 13", "options": ["7", "8", "9", "10"], "correctOptionIndex": 1, "hint": "13'ten 5 çıkar.", "explanation": "13 - 5 = 8 olduğu için eksik sayı 8'dir.", "difficulty": "orta", "points": 8 },
+  { "id": "m2_31", "gradeLevel": 2, "category": "Eksik sayıyı bulma", "questionText": "20 - ? = 12", "options": ["6", "7", "8", "9"], "correctOptionIndex": 2, "hint": "20'den kaç çıkarınca 12 olur?", "explanation": "20 - 8 = 12 olduğu için eksik sayı 8'dir.", "difficulty": "orta", "points": 8 },
+  { "id": "m2_32", "gradeLevel": 2, "category": "Basit problemler", "questionText": "Ayşe'nin 7 kalemi vardı. 6 kalem daha aldı. Kaç kalemi oldu?", "options": ["12", "13", "14", "15"], "correctOptionIndex": 1, "hint": "Daha aldığı için toplama yap.", "explanation": "7 + 6 = 13 kalem.", "difficulty": "orta", "points": 8 },
+  { "id": "m2_33", "gradeLevel": 2, "category": "Basit problemler", "questionText": "Ağaçta 15 kuş vardı. 6 tanesi uçtu. Kaç kuş kaldı?", "options": ["8", "9", "10", "11"], "correctOptionIndex": 1, "hint": "Uçtuğu için çıkarma yap.", "explanation": "15 - 6 = 9 kuş kaldı.", "difficulty": "orta", "points": 8 },
+  { "id": "m2_34", "gradeLevel": 2, "category": "Basit problemler", "questionText": "3 tabağın her birinde 2 elma var. Toplam kaç elma vardır?", "options": ["5", "6", "7", "8"], "correctOptionIndex": 1, "hint": "2 + 2 + 2 kaç eder?", "explanation": "3 tabakta 2'şer elma: 2 + 2 + 2 = 6 elma.", "difficulty": "orta", "points": 8 },
+  { "id": "m2_35", "gradeLevel": 2, "category": "Sayıları karşılaştırma", "questionText": "78 ile 87 sayılarından hangisi daha büyüktür?", "options": ["78", "87", "İkisi eşit", "Bilinmez"], "correctOptionIndex": 1, "hint": "Onlar basamağına bak.", "explanation": "87'nin onlar basamağı 8, 78'in ise 7 olduğu için 87 büyüktür.", "difficulty": "kolay", "points": 5 },
+  { "id": "m2_36", "gradeLevel": 2, "category": "Sayıları karşılaştırma", "questionText": "50 ? 50 ifadesinde boşluğa hangi işaret gelir?", "options": [">", "<", "=", "+"], "correctOptionIndex": 2, "hint": "İki sayı aynı mı?", "explanation": "İki sayı eşit olduğu için 50 = 50 olur.", "difficulty": "kolay", "points": 5 },
+  { "id": "m2_37", "gradeLevel": 2, "category": "Sayıları karşılaştırma", "questionText": "34, 43 ve 29 sayılarından en büyüğü hangisidir?", "options": ["34", "43", "29", "Hepsi eşit"], "correctOptionIndex": 1, "hint": "Onlar basamağı en büyük olan.", "explanation": "43 sayısı diğerlerinden büyüktür.", "difficulty": "orta", "points": 8 },
+  { "id": "m2_38", "gradeLevel": 2, "category": "Geometrik şekiller", "questionText": "Karşılıklı kenarları eşit, dört kenarlı ama kare olmayan şekil hangisidir?", "options": ["Üçgen", "Kare", "Dikdörtgen", "Daire"], "correctOptionIndex": 2, "hint": "Bir kapı bu şekle benzer.", "explanation": "Dikdörtgenin dört kenarı vardır; karşılıklı kenarları eşittir ama tüm kenarları eşit değildir.", "difficulty": "orta", "points": 8 },
+  { "id": "m2_39", "gradeLevel": 2, "category": "Geometrik şekiller", "questionText": "Üçgenin kaç köşesi vardır?", "options": ["2", "3", "4", "5"], "correctOptionIndex": 1, "hint": "Kenar sayısı kadar köşesi var.", "explanation": "Üçgenin 3 köşesi vardır.", "difficulty": "kolay", "points": 5 },
+  { "id": "m2_40", "gradeLevel": 2, "category": "Geometrik şekiller", "questionText": "Bir topun gölgesi hangi şekle benzer?", "options": ["Kare", "Üçgen", "Daire", "Dikdörtgen"], "correctOptionIndex": 2, "hint": "Top yuvarlaktır.", "explanation": "Yuvarlak olduğu için topun gölgesi daireye benzer.", "difficulty": "kolay", "points": 5 },
+  { "id": "m2_41", "gradeLevel": 2, "category": "Örüntüler", "questionText": "10, 20, 30, ?, 50 Örüntüde eksik sayı nedir?", "options": ["35", "40", "45", "50"], "correctOptionIndex": 1, "hint": "Her sayı 10 artıyor.", "explanation": "Örüntü 10'ar artıyor: 30 + 10 = 40.", "difficulty": "kolay", "points": 5 },
+  { "id": "m2_42", "gradeLevel": 2, "category": "Örüntüler", "questionText": "1, 3, 5, 7, ? Örüntüde sıradaki sayı nedir?", "options": ["8", "9", "10", "11"], "correctOptionIndex": 1, "hint": "Tek sayılar 2'şer artıyor.", "explanation": "Örüntü 2'şer artıyor: 7 + 2 = 9.", "difficulty": "orta", "points": 8 },
+  { "id": "m2_43", "gradeLevel": 2, "category": "Örüntüler", "questionText": "100, 90, 80, ? Örüntüde sıradaki sayı nedir?", "options": ["60", "65", "70", "75"], "correctOptionIndex": 2, "hint": "Her sayı 10 azalıyor.", "explanation": "Örüntü 10'ar azalıyor: 80 - 10 = 70.", "difficulty": "orta", "points": 8 },
+  { "id": "m2_44", "gradeLevel": 2, "category": "Saat ve zaman bilgisi", "questionText": "Saat tam 6'yı gösteriyorsa akrep (kısa ibre) hangi sayıdadır?", "options": ["3", "6", "9", "12"], "correctOptionIndex": 1, "hint": "Tam saatte akrep o sayının üstündedir.", "explanation": "Saat tam 6 ise akrep 6 sayısının üzerindedir.", "difficulty": "orta", "points": 8 },
+  { "id": "m2_45", "gradeLevel": 2, "category": "Saat ve zaman bilgisi", "questionText": "Bir günde kaç saat vardır?", "options": ["12", "24", "30", "60"], "correctOptionIndex": 1, "hint": "Gece ve gündüzün toplamı.", "explanation": "Bir günde 24 saat vardır.", "difficulty": "orta", "points": 8 },
+  { "id": "m2_46", "gradeLevel": 2, "category": "Saat ve zaman bilgisi", "questionText": "Öğlen saati kaçtır?", "options": ["10", "11", "12", "1"], "correctOptionIndex": 2, "hint": "Günün tam ortası.", "explanation": "Öğlen saat 12'dir.", "difficulty": "kolay", "points": 5 },
+  { "id": "m2_47", "gradeLevel": 2, "category": "Toplama işlemleri", "questionText": "12 + 13 + 5 = ?", "options": ["28", "29", "30", "31"], "correctOptionIndex": 2, "hint": "Önce 12 + 13 = 25, sonra 5 ekle.", "explanation": "12 + 13 + 5 = 30.", "difficulty": "zor", "points": 10 },
+  { "id": "m2_48", "gradeLevel": 2, "category": "Çıkarma işlemleri", "questionText": "33 - 11 = ?", "options": ["20", "21", "22", "23"], "correctOptionIndex": 2, "hint": "Onlar ve birleri ayrı çıkar.", "explanation": "33 - 11 = 22.", "difficulty": "kolay", "points": 5 },
+  { "id": "m2_49", "gradeLevel": 2, "category": "Eksik sayıyı bulma", "questionText": "9 + ? = 20", "options": ["10", "11", "12", "13"], "correctOptionIndex": 1, "hint": "20 - 9 kaç eder?", "explanation": "20 - 9 = 11 olduğu için eksik sayı 11'dir.", "difficulty": "orta", "points": 8 },
+  { "id": "m2_50", "gradeLevel": 2, "category": "Basit problemler", "questionText": "Bir kutuda 10 bilye var. Ali 3, Veli 2 bilye aldı. Kaç bilye kaldı?", "options": ["4", "5", "6", "7"], "correctOptionIndex": 1, "hint": "Önce alınanları topla, sonra çıkar.", "explanation": "Alınan: 3 + 2 = 5. Kalan: 10 - 5 = 5 bilye.", "difficulty": "zor", "points": 10 },
+
+  { "id": "m3_21", "gradeLevel": 3, "category": "Üç basamaklı sayılar", "questionText": "320 + 150 = ?", "options": ["460", "470", "480", "490"], "correctOptionIndex": 1, "hint": "Yüzler ve onları ayrı topla.", "explanation": "320 + 150 = 470.", "difficulty": "orta", "points": 8 },
+  { "id": "m3_22", "gradeLevel": 3, "category": "Üç basamaklı sayılar", "questionText": "250 + 250 = ?", "options": ["400", "450", "500", "550"], "correctOptionIndex": 2, "hint": "Aynı sayının iki katı.", "explanation": "250 + 250 = 500.", "difficulty": "kolay", "points": 5 },
+  { "id": "m3_23", "gradeLevel": 3, "category": "Toplama ve çıkarma problemleri", "questionText": "600 - 450 = ?", "options": ["140", "150", "160", "170"], "correctOptionIndex": 1, "hint": "600 - 400 = 200, sonra 50 çıkar.", "explanation": "600 - 450 = 150.", "difficulty": "orta", "points": 8 },
+  { "id": "m3_24", "gradeLevel": 3, "category": "Toplama ve çıkarma problemleri", "questionText": "800 - 250 = ?", "options": ["540", "550", "560", "570"], "correctOptionIndex": 1, "hint": "800 - 200 = 600, sonra 50 çıkar.", "explanation": "800 - 250 = 550.", "difficulty": "orta", "points": 8 },
+  { "id": "m3_25", "gradeLevel": 3, "category": "Çarpma işlemleri", "questionText": "7 x 8 = ?", "options": ["48", "54", "56", "63"], "correctOptionIndex": 2, "hint": "7'nin çarpım tablosunu hatırla.", "explanation": "7 x 8 = 56.", "difficulty": "orta", "points": 8 },
+  { "id": "m3_26", "gradeLevel": 3, "category": "Çarpma işlemleri", "questionText": "9 x 6 = ?", "options": ["48", "54", "56", "60"], "correctOptionIndex": 1, "hint": "9 x 6 = 9'un 6 katı.", "explanation": "9 x 6 = 54.", "difficulty": "orta", "points": 8 },
+  { "id": "m3_27", "gradeLevel": 3, "category": "Çarpma işlemleri", "questionText": "5 x 12 = ?", "options": ["50", "55", "60", "65"], "correctOptionIndex": 2, "hint": "12'yi 5 kez topla.", "explanation": "5 x 12 = 60.", "difficulty": "orta", "points": 8 },
+  { "id": "m3_28", "gradeLevel": 3, "category": "Çarpma işlemleri", "questionText": "7 x 7 = ?", "options": ["42", "48", "49", "56"], "correctOptionIndex": 2, "hint": "Bir sayının kendisiyle çarpımı.", "explanation": "7 x 7 = 49.", "difficulty": "orta", "points": 8 },
+  { "id": "m3_29", "gradeLevel": 3, "category": "Bölme mantığı", "questionText": "48 ÷ 6 = ?", "options": ["6", "7", "8", "9"], "correctOptionIndex": 2, "hint": "6 ile hangi sayı çarpılınca 48 eder?", "explanation": "48 ÷ 6 = 8, çünkü 6 x 8 = 48.", "difficulty": "orta", "points": 8 },
+  { "id": "m3_30", "gradeLevel": 3, "category": "Bölme mantığı", "questionText": "30 ÷ 5 = ?", "options": ["5", "6", "7", "8"], "correctOptionIndex": 1, "hint": "5 ile hangi sayı çarpılınca 30 eder?", "explanation": "30 ÷ 5 = 6.", "difficulty": "kolay", "points": 5 },
+  { "id": "m3_31", "gradeLevel": 3, "category": "Bölme mantığı", "questionText": "63 ÷ 9 = ?", "options": ["6", "7", "8", "9"], "correctOptionIndex": 1, "hint": "9'un çarpım tablosunu düşün.", "explanation": "63 ÷ 9 = 7, çünkü 9 x 7 = 63.", "difficulty": "orta", "points": 8 },
+  { "id": "m3_32", "gradeLevel": 3, "category": "Bölme mantığı", "questionText": "18 elma 3 sepete eşit paylaştırılırsa her sepette kaç elma olur?", "options": ["5", "6", "7", "8"], "correctOptionIndex": 1, "hint": "18'i 3'e böl.", "explanation": "18 ÷ 3 = 6 elma.", "difficulty": "orta", "points": 8 },
+  { "id": "m3_33", "gradeLevel": 3, "category": "Toplama ve çıkarma problemleri", "questionText": "145 + 267 = ?", "options": ["402", "412", "422", "432"], "correctOptionIndex": 1, "hint": "Birler: 5 + 7 = 12, elde var.", "explanation": "145 + 267 = 412.", "difficulty": "zor", "points": 10 },
+  { "id": "m3_34", "gradeLevel": 3, "category": "Toplama ve çıkarma problemleri", "questionText": "Bir okulda 350 öğrenci var. 175'i kız ise kaç erkek öğrenci vardır?", "options": ["165", "170", "175", "180"], "correctOptionIndex": 2, "hint": "Toplam öğrenciden kızları çıkar.", "explanation": "350 - 175 = 175 erkek öğrenci.", "difficulty": "zor", "points": 10 },
+  { "id": "m3_35", "gradeLevel": 3, "category": "Çarpma işlemleri", "questionText": "4 kutunun her birinde 25 kalem var. Toplam kaç kalem vardır?", "options": ["75", "100", "125", "150"], "correctOptionIndex": 1, "hint": "4 x 25 kaç eder?", "explanation": "4 x 25 = 100 kalem.", "difficulty": "orta", "points": 8 },
+  { "id": "m3_36", "gradeLevel": 3, "category": "Kesirlerin temelleri", "questionText": "Bir pizza 8 eşit parçaya bölündü. 4 parçası yendiyse yenen kısım hangi kesirdir?", "options": ["4/8", "8/4", "4/4", "1/8"], "correctOptionIndex": 0, "hint": "Yenen parça paya, toplam parça paydaya.", "explanation": "8 parçanın 4'ü 4/8 olarak gösterilir.", "difficulty": "orta", "points": 8 },
+  { "id": "m3_37", "gradeLevel": 3, "category": "Kesirlerin temelleri", "questionText": "Bir bütünün yarısı hangi kesirle gösterilir?", "options": ["1/2", "1/3", "1/4", "2/2"], "correctOptionIndex": 0, "hint": "İkiye bölünmüş bir parça.", "explanation": "Yarım = 1/2.", "difficulty": "kolay", "points": 5 },
+  { "id": "m3_38", "gradeLevel": 3, "category": "Kesirlerin temelleri", "questionText": "Bir bütün 5 eşit parçaya ayrıldı. 2 parçası hangi kesirdir?", "options": ["5/2", "2/5", "2/3", "3/5"], "correctOptionIndex": 1, "hint": "Alınan parça paya yazılır.", "explanation": "5 parçanın 2'si 2/5 olarak gösterilir.", "difficulty": "zor", "points": 10 },
+  { "id": "m3_39", "gradeLevel": 3, "category": "Ölçme", "questionText": "2 metre kaç santimetredir?", "options": ["20", "200", "250", "2000"], "correctOptionIndex": 1, "hint": "1 metre 100 cm'dir.", "explanation": "2 metre = 2 x 100 = 200 santimetre.", "difficulty": "orta", "points": 8 },
+  { "id": "m3_40", "gradeLevel": 3, "category": "Ölçme", "questionText": "1 saat kaç dakikadır?", "options": ["30", "45", "60", "90"], "correctOptionIndex": 2, "hint": "Saatin tam turu.", "explanation": "1 saat 60 dakikadır.", "difficulty": "kolay", "points": 5 },
+  { "id": "m3_41", "gradeLevel": 3, "category": "Ölçme", "questionText": "500 gram + 500 gram kaç kilogram eder?", "options": ["1 kg", "2 kg", "500 kg", "5 kg"], "correctOptionIndex": 0, "hint": "1000 gram = 1 kg.", "explanation": "500 + 500 = 1000 gram = 1 kilogram.", "difficulty": "zor", "points": 10 },
+  { "id": "m3_42", "gradeLevel": 3, "category": "Para problemleri", "questionText": "2 TL + 50 kuruş + 50 kuruş kaç lira eder?", "options": ["2 TL", "3 TL", "4 TL", "5 TL"], "correctOptionIndex": 1, "hint": "İki tane 50 kuruş 1 lira eder.", "explanation": "50 + 50 = 100 kuruş = 1 TL. 2 + 1 = 3 TL.", "difficulty": "zor", "points": 10 },
+  { "id": "m3_43", "gradeLevel": 3, "category": "Para problemleri", "questionText": "Ali'nin 10 lirası var. 7 liraya oyuncak aldı. Kaç lira kaldı?", "options": ["2", "3", "4", "5"], "correctOptionIndex": 1, "hint": "10 - 7 kaç eder?", "explanation": "10 - 7 = 3 lira kaldı.", "difficulty": "kolay", "points": 5 },
+  { "id": "m3_44", "gradeLevel": 3, "category": "Para problemleri", "questionText": "5 tane 2 liralık bozuk para kaç lira eder?", "options": ["8", "10", "12", "15"], "correctOptionIndex": 1, "hint": "5 x 2 kaç eder?", "explanation": "5 x 2 = 10 lira.", "difficulty": "orta", "points": 8 },
+  { "id": "m3_45", "gradeLevel": 3, "category": "Grafik ve tablo okuma", "questionText": "Bir maçta Ali 4, Ayşe 6, Can 5 gol attı. En çok golü kim attı?", "options": ["Ali", "Ayşe", "Can", "Hepsi eşit"], "correctOptionIndex": 1, "hint": "En büyük sayıyı bul.", "explanation": "Ayşe 6 golle en çok golü attı.", "difficulty": "orta", "points": 8 },
+  { "id": "m3_46", "gradeLevel": 3, "category": "Grafik ve tablo okuma", "questionText": "Aynı maçta (Ali 4, Ayşe 6, Can 5) toplam kaç gol atıldı?", "options": ["14", "15", "16", "17"], "correctOptionIndex": 1, "hint": "Üç sayıyı topla.", "explanation": "4 + 6 + 5 = 15 gol.", "difficulty": "orta", "points": 8 },
+  { "id": "m3_47", "gradeLevel": 3, "category": "Geometri", "questionText": "Karenin kaç kenarı vardır?", "options": ["3", "4", "5", "6"], "correctOptionIndex": 1, "hint": "Tüm kenarları eşittir.", "explanation": "Karenin 4 kenarı vardır.", "difficulty": "kolay", "points": 5 },
+  { "id": "m3_48", "gradeLevel": 3, "category": "Geometri", "questionText": "Üçgenin kaç köşesi vardır?", "options": ["3", "4", "5", "6"], "correctOptionIndex": 0, "hint": "Adındaki sayıyı düşün.", "explanation": "Üçgenin 3 köşesi vardır.", "difficulty": "kolay", "points": 5 },
+  { "id": "m3_49", "gradeLevel": 3, "category": "Örüntüler", "questionText": "4, 8, 12, 16, ? Örüntüde sıradaki sayı nedir?", "options": ["18", "19", "20", "24"], "correctOptionIndex": 2, "hint": "Her sayı 4 artıyor.", "explanation": "Örüntü 4'er artıyor: 16 + 4 = 20.", "difficulty": "orta", "points": 8 },
+  { "id": "m3_50", "gradeLevel": 3, "category": "Örüntüler", "questionText": "50, 45, 40, ? Örüntüde sıradaki sayı nedir?", "options": ["30", "35", "40", "25"], "correctOptionIndex": 1, "hint": "Her sayı 5 azalıyor.", "explanation": "Örüntü 5'er azalıyor: 40 - 5 = 35.", "difficulty": "orta", "points": 8 }
+]

@@ -1,0 +1,14 @@
+[
+  { "id": "wo_01", "gradeLevel": 2, "words": ["DODO", "kitap", "okumayı", "çok", "sever"] },
+  { "id": "wo_02", "gradeLevel": 2, "words": ["Kuşlar", "gökyüzünde", "özgürce", "uçar"] },
+  { "id": "wo_03", "gradeLevel": 2, "words": ["Annem", "bana", "güzel", "bir", "masal", "anlattı"] },
+  { "id": "wo_04", "gradeLevel": 2, "words": ["Bahçedeki", "çiçekler", "rengârenk", "açtı"] },
+  { "id": "wo_05", "gradeLevel": 2, "words": ["Biz", "çöpleri", "çöp", "kutusuna", "atarız"] },
+  { "id": "wo_06", "gradeLevel": 2, "words": ["Güneş", "sabahları", "erkenden", "doğar"] },
+  { "id": "wo_07", "gradeLevel": 3, "words": ["Arılar", "çiçeklerden", "bal", "yapmak", "için", "nektar", "toplar"] },
+  { "id": "wo_08", "gradeLevel": 3, "words": ["Kütüphanede", "herkes", "sessizce", "kitap", "okur"] },
+  { "id": "wo_09", "gradeLevel": 3, "words": ["Yağmurdan", "sonra", "gökyüzünde", "gökkuşağı", "belirdi"] },
+  { "id": "wo_10", "gradeLevel": 3, "words": ["Dünya", "Güneş'in", "etrafında", "döner"] },
+  { "id": "wo_11", "gradeLevel": 3, "words": ["Sağlıklı", "olmak", "için", "her", "gün", "su", "içmeliyiz"] },
+  { "id": "wo_12", "gradeLevel": 3, "words": ["Arkadaşlarımızla", "paylaşmak", "bizi", "mutlu", "eder"] }
+]

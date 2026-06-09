@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "files": [
+    "stories.json",
+    "math_exercises.json",
+    "daily_life_math.json",
+    "english_exercises.json",
+    "english_verbs.json",
+    "vocabulary.json",
+    "hangman_words.json",
+    "activities.json",
+    "word_order.json",
+    "picture_sentences.json",
+    "sequences.json",
+    "algo_questions.json"
+  ]
+}

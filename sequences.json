@@ -1,0 +1,10 @@
+[
+  { "id": "sq_sandvic", "title": "Sandviç Yapma", "steps": ["Ekmeği ikiye böl", "İçine peynir koy", "Üstüne domates ekle", "İki dilimi birleştir", "Afiyetle ye"] },
+  { "id": "sq_dis", "title": "Diş Fırçalama", "steps": ["Fırçayı ıslat", "Macunu sık", "Dişleri fırçala", "Ağzını çalkala", "Fırçayı yıka"] },
+  { "id": "sq_tohum", "title": "Tohum Ekme", "steps": ["Toprağı hazırla", "Tohumu ek", "Üstünü toprakla ört", "Su ver", "Güneşe bırak"] },
+  { "id": "sq_okul", "title": "Okula Hazırlık", "steps": ["Uyan", "Kahvaltı yap", "Üstünü giy", "Çantanı al", "Okula git"] },
+  { "id": "sq_resim", "title": "Resim Yapma", "steps": ["Kâğıdı al", "Kalemle çiz", "Boyalarla boya", "Resmi sergile"] },
+  { "id": "sq_el", "title": "El Yıkama", "steps": ["Musluğu aç", "Ellerini ıslat", "Sabun sür", "Durula", "Kurula"] },
+  { "id": "sq_cay", "title": "Bitki Sulama", "steps": ["Sulama kabını al", "İçine su doldur", "Bitkiye yaklaş", "Toprağa su ver"] },
+  { "id": "sq_kitap", "title": "Kitap Okuma", "steps": ["Kitabı seç", "Rahat bir yere otur", "Sayfayı aç", "Dikkatle oku", "Bitince yerine koy"] }
+]

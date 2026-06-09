@@ -1,0 +1,12 @@
+[
+  { "id": "ps_01", "symbol": "sun.max.fill", "options": ["Güneş parlıyor.", "Yağmur yağıyor.", "Kar yağıyor.", "Hava karanlık."], "correctOptionIndex": 0, "explanation": "Güneş resmi: 'Güneş parlıyor.' cümlesi uygundur." },
+  { "id": "ps_02", "symbol": "cloud.rain.fill", "options": ["Güneş açtı.", "Yağmur yağıyor.", "Rüzgâr durdu.", "Kar eridi."], "correctOptionIndex": 1, "explanation": "Yağmur bulutu resmi: 'Yağmur yağıyor.' uygundur." },
+  { "id": "ps_03", "symbol": "pawprint.fill", "options": ["Bir araba geçti.", "Bir hayvan koşuyor.", "Çiçek açtı.", "Top yuvarlandı."], "correctOptionIndex": 1, "explanation": "Pati izi resmi: 'Bir hayvan koşuyor.' uygundur." },
+  { "id": "ps_04", "symbol": "book.fill", "options": ["Çocuk kitap okuyor.", "Çocuk koşuyor.", "Çocuk uyuyor.", "Çocuk yemek yiyor."], "correctOptionIndex": 0, "explanation": "Kitap resmi: 'Çocuk kitap okuyor.' uygundur." },
+  { "id": "ps_05", "symbol": "leaf.fill", "options": ["Yaprak dökülüyor.", "Deniz dalgalı.", "Araba hızlı.", "Lamba yanıyor."], "correctOptionIndex": 0, "explanation": "Yaprak resmi: 'Yaprak dökülüyor.' uygundur." },
+  { "id": "ps_06", "symbol": "cup.and.saucer.fill", "options": ["Top zıpladı.", "Sıcak bir içecek hazır.", "Kuş uçtu.", "Kapı açıldı."], "correctOptionIndex": 1, "explanation": "Fincan resmi: 'Sıcak bir içecek hazır.' uygundur." },
+  { "id": "ps_07", "symbol": "bicycle", "options": ["Çocuk bisiklet sürüyor.", "Çocuk yüzüyor.", "Çocuk çiziyor.", "Çocuk şarkı söylüyor."], "correctOptionIndex": 0, "explanation": "Bisiklet resmi: 'Çocuk bisiklet sürüyor.' uygundur." },
+  { "id": "ps_08", "symbol": "snowflake", "options": ["Hava çok sıcak.", "Kış geldi, hava soğuk.", "Çiçekler açtı.", "Deniz ılık."], "correctOptionIndex": 1, "explanation": "Kar tanesi resmi: 'Kış geldi, hava soğuk.' uygundur." },
+  { "id": "ps_09", "symbol": "moon.stars.fill", "options": ["Sabah oldu.", "Gece oldu, yıldızlar parlıyor.", "Öğle vakti.", "Güneş doğdu."], "correctOptionIndex": 1, "explanation": "Ay ve yıldız resmi: 'Gece oldu, yıldızlar parlıyor.' uygundur." },
+  { "id": "ps_10", "symbol": "fish.fill", "options": ["Balık suda yüzüyor.", "Kuş ağaçta.", "Araba garajda.", "Kalem masada."], "correctOptionIndex": 0, "explanation": "Balık resmi: 'Balık suda yüzüyor.' uygundur." }
+]

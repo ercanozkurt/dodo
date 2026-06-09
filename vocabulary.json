@@ -1,0 +1,2042 @@
+[
+  {
+    "id": "vm_01",
+    "activity": "anlam",
+    "gradeLevel": 2,
+    "questionText": "'Cesur' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Korkak",
+      "Yürekli, korkusuz",
+      "Üzgün",
+      "Yorgun"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Korkmadan hareket eden kişi.",
+    "explanation": "Cesur: korkusuz, yürekli demektir.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "vm_02",
+    "activity": "anlam",
+    "gradeLevel": 2,
+    "questionText": "'Cömert' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Cimri",
+      "Eli açık, paylaşan",
+      "Kızgın",
+      "Sessiz"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Sahip olduklarını seve seve paylaşan.",
+    "explanation": "Cömert: eli açık, paylaşmayı seven demektir.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "vm_03",
+    "activity": "anlam",
+    "gradeLevel": 2,
+    "questionText": "'Sabırlı' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Aceleci",
+      "Telaşsız, bekleyebilen",
+      "Mutsuz",
+      "Hızlı"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Acele etmeden bekleyebilen.",
+    "explanation": "Sabırlı: telaş etmeden bekleyebilen demektir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vm_04",
+    "activity": "anlam",
+    "gradeLevel": 2,
+    "questionText": "'Meraklı' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Tembel",
+      "Öğrenmeye hevesli",
+      "Korkak",
+      "Yorgun"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Sürekli yeni şeyler öğrenmek isteyen.",
+    "explanation": "Meraklı: öğrenmeye hevesli, araştıran demektir.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "vm_05",
+    "activity": "anlam",
+    "gradeLevel": 2,
+    "questionText": "'Dürüst' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Yalancı",
+      "Doğru sözlü, güvenilir",
+      "Kaba",
+      "Cimri"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Her zaman doğruyu söyleyen.",
+    "explanation": "Dürüst: doğru sözlü ve güvenilir demektir.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "vm_06",
+    "activity": "anlam",
+    "gradeLevel": 3,
+    "questionText": "'Nazik' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Kaba",
+      "Kibar, ince davranan",
+      "Bencil",
+      "Hızlı"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Başkalarına kibar davranan.",
+    "explanation": "Nazik: kibar, ince ve saygılı davranan demektir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vm_07",
+    "activity": "anlam",
+    "gradeLevel": 3,
+    "questionText": "'Misafirperver' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Konukları güler yüzle ağırlayan",
+      "Cimri",
+      "Kaba",
+      "Korkak"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Misafirleri sıcak karşılayan.",
+    "explanation": "Misafirperver: konukları güler yüzle ağırlamayı seven demektir.",
+    "difficulty": "zor",
+    "points": 10
+  },
+  {
+    "id": "vm_08",
+    "activity": "anlam",
+    "gradeLevel": 3,
+    "questionText": "'Becerikli' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Beceriksiz",
+      "Elinden iş gelen, hünerli",
+      "Tembel",
+      "Yavaş"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "İşlerini kolayca ve iyi yapan.",
+    "explanation": "Becerikli: elinden iş gelen, hünerli demektir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vm_09",
+    "activity": "anlam",
+    "gradeLevel": 2,
+    "questionText": "'Çalışkan' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Tembel",
+      "Gayretli, çok çalışan",
+      "Üzgün",
+      "Sessiz"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Görevlerini hevesle yapan.",
+    "explanation": "Çalışkan: gayretli, çok çalışan demektir.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "vm_10",
+    "activity": "anlam",
+    "gradeLevel": 3,
+    "questionText": "'Sorumlu' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Görevini yerine getiren",
+      "Umursamaz",
+      "Şımarık",
+      "Korkak"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Üzerine düşen işi yapan.",
+    "explanation": "Sorumlu: görevini bilen ve yerine getiren demektir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vm_11",
+    "activity": "anlam",
+    "gradeLevel": 2,
+    "questionText": "'Yardımsever' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Bencil",
+      "Başkalarına yardım etmeyi seven",
+      "Tembel",
+      "Kızgın"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "İhtiyacı olana el uzatan.",
+    "explanation": "Yardımsever: başkalarına yardım etmeyi seven demektir.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "vm_12",
+    "activity": "anlam",
+    "gradeLevel": 3,
+    "questionText": "'Azimli' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Çabuk vazgeçen",
+      "Hedefinden vazgeçmeyen, kararlı",
+      "Tembel",
+      "Korkak"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Zorluklara rağmen pes etmeyen.",
+    "explanation": "Azimli: kararlı, kolay kolay vazgeçmeyen demektir.",
+    "difficulty": "zor",
+    "points": 10
+  },
+  {
+    "id": "vs_01",
+    "activity": "eşanlam",
+    "gradeLevel": 2,
+    "questionText": "'Misafir' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Komşu",
+      "Konuk",
+      "Düşman",
+      "Yabancı"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Eve gelen kişi.",
+    "explanation": "Misafir ile konuk eş anlamlıdır.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "vs_02",
+    "activity": "eşanlam",
+    "gradeLevel": 2,
+    "questionText": "'Okul' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Ev",
+      "Mektep",
+      "Bahçe",
+      "Park"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Eski adıyla aynı yer.",
+    "explanation": "Okul ile mektep eş anlamlıdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vs_03",
+    "activity": "eşanlam",
+    "gradeLevel": 3,
+    "questionText": "'Hekim' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Hemşire",
+      "Doktor",
+      "Öğretmen",
+      "Eczacı"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Hastaları iyileştiren kişi.",
+    "explanation": "Hekim ile doktor eş anlamlıdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vs_04",
+    "activity": "eşanlam",
+    "gradeLevel": 2,
+    "questionText": "'Siyah' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Beyaz",
+      "Kara",
+      "Mavi",
+      "Gri"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Gecenin rengi.",
+    "explanation": "Siyah ile kara eş anlamlıdır.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "vs_05",
+    "activity": "eşanlam",
+    "gradeLevel": 2,
+    "questionText": "'Beyaz' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Ak",
+      "Kara",
+      "Kızıl",
+      "Sarı"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Karın rengi.",
+    "explanation": "Beyaz ile ak eş anlamlıdır.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "vs_06",
+    "activity": "eşanlam",
+    "gradeLevel": 3,
+    "questionText": "'Yıl' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Ay",
+      "Sene",
+      "Hafta",
+      "Gün"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "365 günlük süre.",
+    "explanation": "Yıl ile sene eş anlamlıdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vs_07",
+    "activity": "eşanlam",
+    "gradeLevel": 2,
+    "questionText": "'Armağan' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Hediye",
+      "Para",
+      "Mektup",
+      "Çiçek"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Doğum gününde verilen.",
+    "explanation": "Armağan ile hediye eş anlamlıdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vs_08",
+    "activity": "eşanlam",
+    "gradeLevel": 3,
+    "questionText": "'Vatan' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Şehir",
+      "Yurt",
+      "Köy",
+      "Sokak"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Üzerinde yaşadığımız ülke.",
+    "explanation": "Vatan ile yurt eş anlamlıdır.",
+    "difficulty": "zor",
+    "points": 10
+  },
+  {
+    "id": "vs_09",
+    "activity": "eşanlam",
+    "gradeLevel": 3,
+    "questionText": "'Cevap' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Soru",
+      "Yanıt",
+      "Ödev",
+      "Konu"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Soruya verilen karşılık.",
+    "explanation": "Cevap ile yanıt eş anlamlıdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vs_10",
+    "activity": "eşanlam",
+    "gradeLevel": 2,
+    "questionText": "'Mutlu' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Üzgün",
+      "Sevinçli",
+      "Kızgın",
+      "Yorgun"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Gülümseten duygu.",
+    "explanation": "Mutlu ile sevinçli eş anlamlıdır.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "vs_11",
+    "activity": "eşanlam",
+    "gradeLevel": 2,
+    "questionText": "'Güzel' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Çirkin",
+      "Hoş",
+      "Kötü",
+      "Eski"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Beğenilen şey.",
+    "explanation": "Güzel ile hoş eş anlamlıdır.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "vs_12",
+    "activity": "eşanlam",
+    "gradeLevel": 3,
+    "questionText": "'İhtiyar' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Genç",
+      "Yaşlı",
+      "Çocuk",
+      "Bebek"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Yaşı çok ilerlemiş kişi.",
+    "explanation": "İhtiyar ile yaşlı eş anlamlıdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "va_01",
+    "activity": "zıtanlam",
+    "gradeLevel": 2,
+    "questionText": "'Hızlı' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Yavaş",
+      "Çabuk",
+      "Atik",
+      "Seri"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Kaplumbağa gibi.",
+    "explanation": "Hızlı'nın zıttı yavaştır.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "va_02",
+    "activity": "zıtanlam",
+    "gradeLevel": 2,
+    "questionText": "'Büyük' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Kocaman",
+      "Küçük",
+      "Geniş",
+      "İri"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Karıncanın boyutu.",
+    "explanation": "Büyük'ün zıttı küçüktür.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "va_03",
+    "activity": "zıtanlam",
+    "gradeLevel": 2,
+    "questionText": "'Uzun' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Kısa",
+      "İnce",
+      "Geniş",
+      "Yüksek"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Cüce gibi.",
+    "explanation": "Uzun'un zıttı kısadır.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "va_04",
+    "activity": "zıtanlam",
+    "gradeLevel": 3,
+    "questionText": "'Açık' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Kapalı",
+      "Geniş",
+      "Net",
+      "Aydınlık"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Kapı için düşün.",
+    "explanation": "Açık'ın zıttı kapalıdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "va_05",
+    "activity": "zıtanlam",
+    "gradeLevel": 2,
+    "questionText": "'Sıcak' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Ilık",
+      "Soğuk",
+      "Yumuşak",
+      "Nemli"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Kışın hava.",
+    "explanation": "Sıcak'ın zıttı soğuktur.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "va_06",
+    "activity": "zıtanlam",
+    "gradeLevel": 2,
+    "questionText": "'İyi' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Güzel",
+      "Kötü",
+      "Doğru",
+      "Hoş"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Olumsuz olan.",
+    "explanation": "İyi'nin zıttı kötüdür.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "va_07",
+    "activity": "zıtanlam",
+    "gradeLevel": 3,
+    "questionText": "'Mutlu' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Neşeli",
+      "Üzgün",
+      "Sevinçli",
+      "Keyifli"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Ağlatan duygu.",
+    "explanation": "Mutlu'nun zıttı üzgündür.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "va_08",
+    "activity": "zıtanlam",
+    "gradeLevel": 3,
+    "questionText": "'Aydınlık' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Parlak",
+      "Karanlık",
+      "Işıklı",
+      "Berrak"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Işık olmayınca.",
+    "explanation": "Aydınlık'ın zıttı karanlıktır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "va_09",
+    "activity": "zıtanlam",
+    "gradeLevel": 2,
+    "questionText": "'Doğru' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Gerçek",
+      "Yanlış",
+      "Düz",
+      "Net"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Hatalı olan.",
+    "explanation": "Doğru'nun zıttı yanlıştır.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "va_10",
+    "activity": "zıtanlam",
+    "gradeLevel": 3,
+    "questionText": "'Temiz' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Pak",
+      "Kirli",
+      "Düzenli",
+      "Parlak"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Yıkanması gereken.",
+    "explanation": "Temiz'in zıttı kirlidir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "va_11",
+    "activity": "zıtanlam",
+    "gradeLevel": 3,
+    "questionText": "'Zengin' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Varlıklı",
+      "Fakir",
+      "Cömert",
+      "Mutlu"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Parası az olan.",
+    "explanation": "Zengin'in zıttı fakirdir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "va_12",
+    "activity": "zıtanlam",
+    "gradeLevel": 2,
+    "questionText": "'Cesur' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Yürekli",
+      "Korkak",
+      "Atılgan",
+      "Güçlü"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Korkudan saklanan.",
+    "explanation": "Cesur'un zıttı korkaktır.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "vc_01",
+    "activity": "cümle",
+    "gradeLevel": 2,
+    "questionText": "DODO, arkadaşına yardım ederek çok … davrandı.",
+    "options": [
+      "yardımsever",
+      "kaba",
+      "tembel",
+      "bencil"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Yardım eden kişi nasıl davranır?",
+    "explanation": "Yardım etmek yardımsever bir davranıştır.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "vc_02",
+    "activity": "cümle",
+    "gradeLevel": 2,
+    "questionText": "Bahçedeki tohumlar yağmurla sulanınca yavaş yavaş … başladı.",
+    "options": [
+      "büyümeye",
+      "solmaya",
+      "kaçmaya",
+      "uçmaya"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Su ve güneşle tohum ne yapar?",
+    "explanation": "Tohumlar su ve güneşle büyümeye başlar.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "vc_03",
+    "activity": "cümle",
+    "gradeLevel": 2,
+    "questionText": "Kütüphanede herkesin rahat okuması için … olmalıyız.",
+    "options": [
+      "sessiz",
+      "gürültücü",
+      "hızlı",
+      "yorgun"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Kütüphane nasıl bir yerdir?",
+    "explanation": "Kütüphanede sessiz olmalıyız.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "vc_04",
+    "activity": "cümle",
+    "gradeLevel": 2,
+    "questionText": "Çevremizi temiz tutmak için çöpleri … atmalıyız.",
+    "options": [
+      "çöp kutusuna",
+      "yere",
+      "denize",
+      "sokağa"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Çöpün doğru yeri.",
+    "explanation": "Çöpleri çöp kutusuna atmalıyız.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "vc_05",
+    "activity": "cümle",
+    "gradeLevel": 3,
+    "questionText": "Güneş doğunca hava … olur.",
+    "options": [
+      "aydınlık",
+      "karanlık",
+      "soğuk",
+      "yağmurlu"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Güneş ışık verir.",
+    "explanation": "Güneş doğunca hava aydınlık olur.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vc_06",
+    "activity": "cümle",
+    "gradeLevel": 3,
+    "questionText": "Yeni bir şey öğrenmek için çok … olmalıyız.",
+    "options": [
+      "meraklı",
+      "tembel",
+      "korkak",
+      "üzgün"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Öğrenmeyi seven kişi.",
+    "explanation": "Öğrenmek için meraklı olmalıyız.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vc_07",
+    "activity": "cümle",
+    "gradeLevel": 3,
+    "questionText": "Arkadaşımız üzgünken onu … gerekir.",
+    "options": [
+      "neşelendirmek",
+      "kızdırmak",
+      "görmezden gelmek",
+      "yalnız bırakmak"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "İyi bir arkadaş ne yapar?",
+    "explanation": "Üzgün arkadaşımızı neşelendirmeye çalışmalıyız.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vc_08",
+    "activity": "cümle",
+    "gradeLevel": 2,
+    "questionText": "Sağlıklı olmak için her gün dişlerimizi … gerekir.",
+    "options": [
+      "fırçalamak",
+      "unutmak",
+      "boyamak",
+      "saklamak"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Diş sağlığı için.",
+    "explanation": "Dişlerimizi her gün fırçalamalıyız.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "vc_09",
+    "activity": "cümle",
+    "gradeLevel": 3,
+    "questionText": "Trafikte karşıdan karşıya geçerken … kullanmalıyız.",
+    "options": [
+      "yaya geçidini",
+      "koşu yolunu",
+      "bisikleti",
+      "arabayı"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Yayalar nereden geçer?",
+    "explanation": "Karşıya geçerken yaya geçidini kullanmalıyız.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vc_10",
+    "activity": "cümle",
+    "gradeLevel": 3,
+    "questionText": "Büyüklerimizle konuşurken … bir dil kullanmalıyız.",
+    "options": [
+      "nazik",
+      "kaba",
+      "yüksek",
+      "kısa"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Saygılı konuşmak için.",
+    "explanation": "Büyüklerimizle nazik bir dille konuşmalıyız.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vc_11",
+    "activity": "cümle",
+    "gradeLevel": 2,
+    "questionText": "Kışın hava soğuyunca kalın … giyeriz.",
+    "options": [
+      "mont",
+      "şort",
+      "terlik",
+      "mayo"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Soğukta bizi ısıtan.",
+    "explanation": "Kışın soğuktan korunmak için mont giyeriz.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "vc_12",
+    "activity": "cümle",
+    "gradeLevel": 3,
+    "questionText": "Bilim insanları merak ettikleri soruları … bulur.",
+    "options": [
+      "araştırarak",
+      "uyuyarak",
+      "oynayarak",
+      "bekleyerek"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Bilim nasıl yapılır?",
+    "explanation": "Bilim insanları araştırıp deney yaparak cevap bulur.",
+    "difficulty": "zor",
+    "points": 10
+  },
+  {
+    "id": "vm_13",
+    "activity": "anlam",
+    "gradeLevel": 3,
+    "questionText": "'Tutumlu' kelimesinin anlamı hangisidir?",
+    "options": [
+      "İsrafçı",
+      "İdareli harcayan",
+      "Cömert",
+      "Zengin"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Parasını dikkatli harcayan.",
+    "explanation": "Tutumlu: idareli, israf etmeyen demektir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vm_14",
+    "activity": "anlam",
+    "gradeLevel": 2,
+    "questionText": "'Vefalı' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Sadık, bağlı",
+      "Hain",
+      "Unutkan",
+      "Kızgın"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Dostluğunu sürdüren.",
+    "explanation": "Vefalı: bağlılığını sürdüren, sadık demektir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vm_15",
+    "activity": "anlam",
+    "gradeLevel": 3,
+    "questionText": "'Hoşgörülü' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Anlayışlı, affedici",
+      "Sinirli",
+      "Bencil",
+      "Aceleci"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Hataları kolay affeden.",
+    "explanation": "Hoşgörülü: anlayışlı ve affedici demektir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vm_16",
+    "activity": "anlam",
+    "gradeLevel": 2,
+    "questionText": "'Alçakgönüllü' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Kibirli",
+      "Övünmeyen, mütevazı",
+      "Cimri",
+      "Korkak"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Başarısıyla böbürlenmeyen.",
+    "explanation": "Alçakgönüllü: övünmeyen, mütevazı demektir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vm_17",
+    "activity": "anlam",
+    "gradeLevel": 3,
+    "questionText": "'Girişken' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Utangaç",
+      "Çekinmeden iletişim kuran",
+      "Tembel",
+      "Kaba"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Kolayca konuşup tanışan.",
+    "explanation": "Girişken: çekinmeden iletişim kurabilen demektir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vm_18",
+    "activity": "anlam",
+    "gradeLevel": 2,
+    "questionText": "'Titiz' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Özenli, dikkatli",
+      "Dağınık",
+      "Tembel",
+      "Aceleci"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "İşini çok özenli yapan.",
+    "explanation": "Titiz: özenli ve dikkatli demektir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vm_19",
+    "activity": "anlam",
+    "gradeLevel": 3,
+    "questionText": "'Üretken' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Çok üreten, verimli",
+      "Tembel",
+      "Yavaş",
+      "Boş"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Çok iş çıkaran.",
+    "explanation": "Üretken: çok üreten, verimli demektir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vm_20",
+    "activity": "anlam",
+    "gradeLevel": 2,
+    "questionText": "'Sevecen' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Şefkatli, sevgi dolu",
+      "Sert",
+      "Kaba",
+      "Soğuk"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Sevgiyle davranan.",
+    "explanation": "Sevecen: şefkatli, sevgi dolu demektir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vm_21",
+    "activity": "anlam",
+    "gradeLevel": 3,
+    "questionText": "'Kararlı' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Verdiği karardan kolay dönmeyen",
+      "Kararsız",
+      "Korkak",
+      "Unutkan"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Kararından vazgeçmeyen.",
+    "explanation": "Kararlı: verdiği karardan kolay dönmeyen demektir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vm_22",
+    "activity": "anlam",
+    "gradeLevel": 2,
+    "questionText": "'Hünerli' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Becerikli, yetenekli",
+      "Beceriksiz",
+      "Tembel",
+      "Yavaş"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Eli işe yatkın.",
+    "explanation": "Hünerli: becerikli ve yetenekli demektir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vm_23",
+    "activity": "anlam",
+    "gradeLevel": 3,
+    "questionText": "'Saygılı' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Değer veren, hürmetli",
+      "Kaba",
+      "Şımarık",
+      "Bencil"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Büyüklerine değer veren.",
+    "explanation": "Saygılı: değer veren, hürmet eden demektir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vm_24",
+    "activity": "anlam",
+    "gradeLevel": 2,
+    "questionText": "'Düzenli' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Eşyalarını yerli yerinde tutan",
+      "Dağınık",
+      "Tembel",
+      "Unutkan"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Her şeyi tertipli tutan.",
+    "explanation": "Düzenli: her şeyi yerli yerinde tutan demektir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vm_25",
+    "activity": "anlam",
+    "gradeLevel": 3,
+    "questionText": "'Konuksever' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Misafir ağırlamayı seven",
+      "Cimri",
+      "Asık suratlı",
+      "Bencil"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Misafirleri iyi ağırlayan.",
+    "explanation": "Konuksever: misafir ağırlamayı seven demektir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vm_26",
+    "activity": "anlam",
+    "gradeLevel": 2,
+    "questionText": "'Üşengeç' kelimesinin anlamı hangisidir?",
+    "options": [
+      "İş yapmaktan kaçan, tembel",
+      "Çalışkan",
+      "Hızlı",
+      "Hevesli"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Bir iş yapmaya isteksiz.",
+    "explanation": "Üşengeç: tembel, iş yapmaktan kaçan demektir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vm_27",
+    "activity": "anlam",
+    "gradeLevel": 3,
+    "questionText": "'Neşeli' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Keyifli, güler yüzlü",
+      "Üzgün",
+      "Sıkıntılı",
+      "Yorgun"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Hep gülen, mutlu.",
+    "explanation": "Neşeli: keyifli ve güler yüzlü demektir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vm_28",
+    "activity": "anlam",
+    "gradeLevel": 2,
+    "questionText": "'Sadık' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Bağlı, güvenilir",
+      "Hain",
+      "Yalancı",
+      "Bencil"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Dostuna ihanet etmeyen.",
+    "explanation": "Sadık: bağlı ve güvenilir demektir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vm_29",
+    "activity": "anlam",
+    "gradeLevel": 3,
+    "questionText": "'Becerikli' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Elinden iş gelen",
+      "Beceriksiz",
+      "Tembel",
+      "Korkak"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "İşleri kolayca yapabilen.",
+    "explanation": "Becerikli: elinden iş gelen, hünerli demektir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vm_30",
+    "activity": "anlam",
+    "gradeLevel": 2,
+    "questionText": "'Kibar' kelimesinin anlamı hangisidir?",
+    "options": [
+      "Nazik, ince davranan",
+      "Kaba",
+      "Bencil",
+      "Sinirli"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "İnce ve saygılı davranan.",
+    "explanation": "Kibar: nazik, ince davranan demektir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vs_13",
+    "activity": "eşanlam",
+    "gradeLevel": 3,
+    "questionText": "'Öğretmen' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Öğrenci",
+      "Muallim",
+      "Müdür",
+      "Veli"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Eski adıyla aynı kişi.",
+    "explanation": "Öğretmen ile muallim eş anlamlıdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vs_14",
+    "activity": "eşanlam",
+    "gradeLevel": 2,
+    "questionText": "'Kelime' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Cümle",
+      "Sözcük",
+      "Harf",
+      "Hece"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Anlamı olan ses topluluğu.",
+    "explanation": "Kelime ile sözcük eş anlamlıdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vs_15",
+    "activity": "eşanlam",
+    "gradeLevel": 3,
+    "questionText": "'Ev' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Bahçe",
+      "Mesken",
+      "Sokak",
+      "Oda"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "İçinde yaşadığımız yer.",
+    "explanation": "Ev ile mesken eş anlamlıdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vs_16",
+    "activity": "eşanlam",
+    "gradeLevel": 2,
+    "questionText": "'Yüz' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "El",
+      "Surat",
+      "Kol",
+      "Ayak"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Göz ve burnun olduğu bölge.",
+    "explanation": "Yüz ile surat eş anlamlıdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vs_17",
+    "activity": "eşanlam",
+    "gradeLevel": 3,
+    "questionText": "'Tabiat' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Şehir",
+      "Doğa",
+      "Bina",
+      "Yol"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Ağaçlar, hayvanlar, dağlar...",
+    "explanation": "Tabiat ile doğa eş anlamlıdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vs_18",
+    "activity": "eşanlam",
+    "gradeLevel": 2,
+    "questionText": "'Yardım' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Engel",
+      "Destek",
+      "Zarar",
+      "Sorun"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Birine el uzatmak.",
+    "explanation": "Yardım ile destek eş anlamlıdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vs_19",
+    "activity": "eşanlam",
+    "gradeLevel": 3,
+    "questionText": "'Akıllı' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Aptal",
+      "Zeki",
+      "Tembel",
+      "Yavaş"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Çabuk öğrenen, anlayan.",
+    "explanation": "Akıllı ile zeki eş anlamlıdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vs_20",
+    "activity": "eşanlam",
+    "gradeLevel": 2,
+    "questionText": "'Çabuk' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Yavaş",
+      "Hızlı",
+      "Ağır",
+      "Durgun"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Kısa sürede yapılan.",
+    "explanation": "Çabuk ile hızlı eş anlamlıdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vs_21",
+    "activity": "eşanlam",
+    "gradeLevel": 3,
+    "questionText": "'Güç' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Zayıflık",
+      "Kuvvet",
+      "Yorgunluk",
+      "Korku"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Kaslarımızdaki kuvvet.",
+    "explanation": "Güç ile kuvvet eş anlamlıdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vs_22",
+    "activity": "eşanlam",
+    "gradeLevel": 2,
+    "questionText": "'Sevinç' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Üzüntü",
+      "Mutluluk",
+      "Korku",
+      "Öfke"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Mutlu olma hâli.",
+    "explanation": "Sevinç ile mutluluk eş anlamlıdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vs_23",
+    "activity": "eşanlam",
+    "gradeLevel": 3,
+    "questionText": "'Düşman' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Dost",
+      "Hasım",
+      "Komşu",
+      "Arkadaş"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Karşıt taraf.",
+    "explanation": "Düşman ile hasım eş anlamlıdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vs_24",
+    "activity": "eşanlam",
+    "gradeLevel": 2,
+    "questionText": "'Öykü' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Şiir",
+      "Hikâye",
+      "Masal",
+      "Şarkı"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Okuduğumuz kısa anlatı.",
+    "explanation": "Öykü ile hikâye eş anlamlıdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vs_25",
+    "activity": "eşanlam",
+    "gradeLevel": 3,
+    "questionText": "'İlk' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Son",
+      "Birinci",
+      "Orta",
+      "İkinci"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "En baştaki.",
+    "explanation": "İlk ile birinci eş anlamlıdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vs_26",
+    "activity": "eşanlam",
+    "gradeLevel": 2,
+    "questionText": "'Bütün' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Parça",
+      "Tüm",
+      "Yarım",
+      "Az"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Tamamının hepsi.",
+    "explanation": "Bütün ile tüm eş anlamlıdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vs_27",
+    "activity": "eşanlam",
+    "gradeLevel": 3,
+    "questionText": "'Kolay' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Zor",
+      "Basit",
+      "Çetin",
+      "Karmaşık"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Yapması rahat olan.",
+    "explanation": "Kolay ile basit eş anlamlıdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vs_28",
+    "activity": "eşanlam",
+    "gradeLevel": 2,
+    "questionText": "'Soru' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Cevap",
+      "Sual",
+      "Ödev",
+      "Konu"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Bir şey öğrenmek için sorulan.",
+    "explanation": "Soru ile sual eş anlamlıdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vs_29",
+    "activity": "eşanlam",
+    "gradeLevel": 3,
+    "questionText": "'Anlam' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Kelime",
+      "Mana",
+      "Cümle",
+      "Ses"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Bir sözün taşıdığı...",
+    "explanation": "Anlam ile mana eş anlamlıdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vs_30",
+    "activity": "eşanlam",
+    "gradeLevel": 2,
+    "questionText": "'Şehir' kelimesine en yakın anlamlı kelime hangisidir?",
+    "options": [
+      "Köy",
+      "Kent",
+      "Mahalle",
+      "Sokak"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Büyük yerleşim yeri.",
+    "explanation": "Şehir ile kent eş anlamlıdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "va_13",
+    "activity": "zıtanlam",
+    "gradeLevel": 3,
+    "questionText": "'Gece' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Akşam",
+      "Gündüz",
+      "Sabah",
+      "Öğle"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Güneşin olduğu zaman.",
+    "explanation": "Gece'nin zıttı gündüzdür.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "va_14",
+    "activity": "zıtanlam",
+    "gradeLevel": 2,
+    "questionText": "'Yaşlı' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "İhtiyar",
+      "Genç",
+      "Çocuk",
+      "Bebek"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Yaşı az olan.",
+    "explanation": "Yaşlı'nın zıttı gençtir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "va_15",
+    "activity": "zıtanlam",
+    "gradeLevel": 3,
+    "questionText": "'Dolu' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Tam",
+      "Boş",
+      "Yarım",
+      "Çok"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "İçinde bir şey olmayan.",
+    "explanation": "Dolu'nun zıttı boştur.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "va_16",
+    "activity": "zıtanlam",
+    "gradeLevel": 2,
+    "questionText": "'Kalın' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Geniş",
+      "İnce",
+      "Uzun",
+      "Sert"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Defterin sayfası gibi.",
+    "explanation": "Kalın'ın zıttı incedir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "va_17",
+    "activity": "zıtanlam",
+    "gradeLevel": 3,
+    "questionText": "'Ağır' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Yüklü",
+      "Hafif",
+      "Sert",
+      "Geniş"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Tüy gibi.",
+    "explanation": "Ağır'ın zıttı hafiftir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "va_18",
+    "activity": "zıtanlam",
+    "gradeLevel": 2,
+    "questionText": "'Yukarı' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "İleri",
+      "Aşağı",
+      "Sağ",
+      "Sol"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Alt yön.",
+    "explanation": "Yukarı'nın zıttı aşağıdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "va_19",
+    "activity": "zıtanlam",
+    "gradeLevel": 3,
+    "questionText": "'Ön' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Yan",
+      "Arka",
+      "Üst",
+      "Alt"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Sırtımızın olduğu yön.",
+    "explanation": "Ön'ün zıttı arkadır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "va_20",
+    "activity": "zıtanlam",
+    "gradeLevel": 2,
+    "questionText": "'Yumuşak' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Esnek",
+      "Sert",
+      "Pürüzsüz",
+      "Islak"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Taş gibi.",
+    "explanation": "Yumuşak'ın zıttı serttir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "va_21",
+    "activity": "zıtanlam",
+    "gradeLevel": 3,
+    "questionText": "'Çok' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Fazla",
+      "Az",
+      "Bol",
+      "Tüm"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Sayıca düşük.",
+    "explanation": "Çok'un zıttı azdır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "va_22",
+    "activity": "zıtanlam",
+    "gradeLevel": 2,
+    "questionText": "'Sevinç' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Mutluluk",
+      "Üzüntü",
+      "Neşe",
+      "Keyif"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Ağlatan duygu.",
+    "explanation": "Sevinç'in zıttı üzüntüdür.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "va_23",
+    "activity": "zıtanlam",
+    "gradeLevel": 3,
+    "questionText": "'Başlangıç' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Giriş",
+      "Son",
+      "İlk",
+      "Açılış"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "En sondaki bölüm.",
+    "explanation": "Başlangıç'ın zıttı sondur.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "va_24",
+    "activity": "zıtanlam",
+    "gradeLevel": 2,
+    "questionText": "'İleri' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Öne",
+      "Geri",
+      "Yukarı",
+      "Hızlı"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Arkaya doğru.",
+    "explanation": "İleri'nin zıttı geridir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "va_25",
+    "activity": "zıtanlam",
+    "gradeLevel": 3,
+    "questionText": "'Kuru' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Sıcak",
+      "Islak",
+      "Sert",
+      "Temiz"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Suya değmiş.",
+    "explanation": "Kuru'nun zıttı ıslaktır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "va_26",
+    "activity": "zıtanlam",
+    "gradeLevel": 2,
+    "questionText": "'Sağlıklı' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Zinde",
+      "Hasta",
+      "Güçlü",
+      "Dinç"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "İyi olmayan.",
+    "explanation": "Sağlıklı'nın zıttı hastadır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "va_27",
+    "activity": "zıtanlam",
+    "gradeLevel": 3,
+    "questionText": "'Cömert' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Eli açık",
+      "Cimri",
+      "Zengin",
+      "İyi"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Paylaşmayı sevmeyen.",
+    "explanation": "Cömert'in zıttı cimridir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "va_28",
+    "activity": "zıtanlam",
+    "gradeLevel": 2,
+    "questionText": "'Nazik' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Kibar",
+      "Kaba",
+      "İnce",
+      "Saygılı"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Görgüsüz davranan.",
+    "explanation": "Nazik'in zıttı kabadır.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "va_29",
+    "activity": "zıtanlam",
+    "gradeLevel": 3,
+    "questionText": "'Düz' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Düzgün",
+      "Eğri",
+      "Pürüzsüz",
+      "Geniş"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Bükülmüş, çarpık.",
+    "explanation": "Düz'ün zıttı eğridir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "va_30",
+    "activity": "zıtanlam",
+    "gradeLevel": 2,
+    "questionText": "'Kazanmak' kelimesinin zıt anlamlısı nedir?",
+    "options": [
+      "Bulmak",
+      "Kaybetmek",
+      "Almak",
+      "Tutmak"
+    ],
+    "correctOptionIndex": 1,
+    "hint": "Yenilmek.",
+    "explanation": "Kazanmak'ın zıttı kaybetmektir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vc_13",
+    "activity": "cümle",
+    "gradeLevel": 3,
+    "questionText": "Akşam olunca gökyüzünde … parlamaya başladı.",
+    "options": [
+      "yıldızlar",
+      "güneş",
+      "bulutlar",
+      "yağmur"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Geceleri görülür.",
+    "explanation": "Akşam olunca gökyüzünde yıldızlar parlar.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vc_14",
+    "activity": "cümle",
+    "gradeLevel": 2,
+    "questionText": "Ödevimi bitirdikten sonra kendimi çok … hissettim.",
+    "options": [
+      "mutlu",
+      "üzgün",
+      "yorgun",
+      "kızgın"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Görev bitince hissedilen.",
+    "explanation": "Ödevini bitirmek mutluluk verir.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "vc_15",
+    "activity": "cümle",
+    "gradeLevel": 3,
+    "questionText": "Bahçedeki çiçekleri her gün … gerekir.",
+    "options": [
+      "sulamak",
+      "koparmak",
+      "ezmek",
+      "saklamak"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Çiçekler suya ihtiyaç duyar.",
+    "explanation": "Çiçekleri sağlıklı tutmak için sulamak gerekir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vc_16",
+    "activity": "cümle",
+    "gradeLevel": 2,
+    "questionText": "Yemekten önce ellerimizi … gerekir.",
+    "options": [
+      "yıkamak",
+      "boyamak",
+      "saklamak",
+      "kurutmak"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Mikroplardan korunmak için.",
+    "explanation": "Sağlık için yemekten önce ellerimizi yıkarız.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "vc_17",
+    "activity": "cümle",
+    "gradeLevel": 3,
+    "questionText": "Kütüphaneden aldığım kitabı zamanında … gerekir.",
+    "options": [
+      "iade etmek",
+      "saklamak",
+      "yırtmak",
+      "atmak"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Başkaları da okuyabilsin diye.",
+    "explanation": "Ödünç kitabı zamanında iade etmeliyiz.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vc_18",
+    "activity": "cümle",
+    "gradeLevel": 2,
+    "questionText": "Doğayı korumak için ağaçları … gerekir.",
+    "options": [
+      "dikmek",
+      "kesmek",
+      "yakmak",
+      "kırmak"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Daha çok yeşil için.",
+    "explanation": "Doğayı korumak için ağaç dikmeliyiz.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "vc_19",
+    "activity": "cümle",
+    "gradeLevel": 3,
+    "questionText": "Hava çok soğuk olduğu için boynuma … taktım.",
+    "options": [
+      "atkı",
+      "şort",
+      "sandalet",
+      "mayo"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Boynu sıcak tutar.",
+    "explanation": "Soğukta boynumuzu atkı ile koruruz.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vc_20",
+    "activity": "cümle",
+    "gradeLevel": 2,
+    "questionText": "Yeni taşınan komşumuzu güler yüzle … .",
+    "options": [
+      "karşıladık",
+      "kovaladık",
+      "görmezden geldik",
+      "kızdık"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "İyi komşuluk için.",
+    "explanation": "Komşumuzu güler yüzle karşılamak naziktir.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "vc_21",
+    "activity": "cümle",
+    "gradeLevel": 3,
+    "questionText": "Sınavda başarılı olmak için düzenli … gerekir.",
+    "options": [
+      "çalışmak",
+      "uyumak",
+      "oynamak",
+      "beklemek"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Başarının yolu.",
+    "explanation": "Başarı için düzenli çalışmak gerekir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vc_22",
+    "activity": "cümle",
+    "gradeLevel": 2,
+    "questionText": "Arkadaşımın kalemi kırılınca ona kendi kalemimi … .",
+    "options": [
+      "ödünç verdim",
+      "sakladım",
+      "kırdım",
+      "attım"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Yardımsever davranış.",
+    "explanation": "Paylaşmak ve yardım etmek güzeldir.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "vc_23",
+    "activity": "cümle",
+    "gradeLevel": 3,
+    "questionText": "Sokakta bulduğum cüzdanı sahibine … .",
+    "options": [
+      "geri verdim",
+      "sakladım",
+      "harcadım",
+      "attım"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Dürüst davranış.",
+    "explanation": "Bulunan eşyayı sahibine vermek dürüstlüktür.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vc_24",
+    "activity": "cümle",
+    "gradeLevel": 2,
+    "questionText": "Deniz kıyısında topladığımız çöpleri … attık.",
+    "options": [
+      "çöp kutusuna",
+      "denize",
+      "kuma",
+      "yere"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Çevreyi korumak için.",
+    "explanation": "Çöpleri çöp kutusuna atmalıyız.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "vc_25",
+    "activity": "cümle",
+    "gradeLevel": 3,
+    "questionText": "Büyüklerimiz konuşurken onları … gerekir.",
+    "options": [
+      "dinlemek",
+      "sözünü kesmek",
+      "gülmek",
+      "bağırmak"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Saygılı davranış.",
+    "explanation": "Büyükler konuşurken onları dinlemeliyiz.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vc_26",
+    "activity": "cümle",
+    "gradeLevel": 2,
+    "questionText": "Bisiklete binerken güvenliğimiz için … takmalıyız.",
+    "options": [
+      "kask",
+      "terlik",
+      "atkı",
+      "kemer"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Başımızı korur.",
+    "explanation": "Bisiklette güvenlik için kask takmalıyız.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "vc_27",
+    "activity": "cümle",
+    "gradeLevel": 3,
+    "questionText": "Sabah erken kalkabilmek için gece erken … gerekir.",
+    "options": [
+      "yatmak",
+      "oynamak",
+      "koşmak",
+      "yemek"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Yeterli uyku için.",
+    "explanation": "Erken kalkmak için erken yatmak gerekir.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vc_28",
+    "activity": "cümle",
+    "gradeLevel": 2,
+    "questionText": "Hayvanları sevmeli ve onlara … davranmalıyız.",
+    "options": [
+      "şefkatle",
+      "kaba",
+      "sert",
+      "kötü"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Onlar da canlı.",
+    "explanation": "Hayvanlara şefkatle davranmalıyız.",
+    "difficulty": "kolay",
+    "points": 5
+  },
+  {
+    "id": "vc_29",
+    "activity": "cümle",
+    "gradeLevel": 3,
+    "questionText": "Bir işi başarmak için pes etmeyip … gerekir.",
+    "options": [
+      "çabalamak",
+      "vazgeçmek",
+      "beklemek",
+      "ağlamak"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Azim gerekir.",
+    "explanation": "Başarmak için pes etmeden çabalamalıyız.",
+    "difficulty": "orta",
+    "points": 8
+  },
+  {
+    "id": "vc_30",
+    "activity": "cümle",
+    "gradeLevel": 2,
+    "questionText": "Dişlerimiz sağlıklı kalsın diye çok … yememeliyiz.",
+    "options": [
+      "şeker",
+      "sebze",
+      "meyve",
+      "yoğurt"
+    ],
+    "correctOptionIndex": 0,
+    "hint": "Dişleri çürütür.",
+    "explanation": "Dişlerimiz için çok şeker yememeliyiz.",
+    "difficulty": "kolay",
+    "points": 5
+  }
+]

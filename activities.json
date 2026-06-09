@@ -1,0 +1,19 @@
+[
+  { "id": "mv_zipla", "category": "hareket", "title": "10 Kez Zıpla", "description": "Yerinde 10 kez yukarı zıpla. Hazır mısın?", "icon": "figure.jumprope", "points": 10 },
+  { "id": "mv_tekayak", "category": "hareket", "title": "Tek Ayak Üzerinde Dur", "description": "20 saniye boyunca tek ayağının üzerinde dengede dur.", "icon": "figure.stand", "points": 10 },
+  { "id": "mv_kirmizi", "category": "hareket", "title": "Üç Kırmızı Eşya Bul", "description": "Odanda kırmızı renkli üç eşya bul ve göster.", "icon": "eye.fill", "points": 10 },
+  { "id": "mv_hayvan", "category": "hareket", "title": "Hayvan Yürüyüşleri", "description": "Beş farklı hayvanın nasıl yürüdüğünü taklit et.", "icon": "hare.fill", "points": 10 },
+  { "id": "mv_dans", "category": "hareket", "title": "Ritimle Dans Et", "description": "Sevdiğin bir şarkının ritmine göre hareket et.", "icon": "music.note", "points": 10 },
+  { "id": "mv_yuruyus", "category": "hareket", "title": "Ailenle Yürüyüş", "description": "Ailenle birlikte kısa bir yürüyüş yap.", "icon": "figure.walk", "points": 15 },
+  { "id": "mv_comel", "category": "hareket", "title": "10 Kez Çömel-Kalk", "description": "Yavaşça 10 kez çömelip kalk.", "icon": "figure.cooldown", "points": 10 },
+  { "id": "mv_nefes", "category": "hareket", "title": "Derin Nefes Molası", "description": "5 kez yavaşça derin nefes al ve ver.", "icon": "wind", "points": 10 },
+
+  { "id": "cr_karakter", "category": "üretkenlik", "title": "Yeni Bir Karakter Çiz", "description": "DODO'nun yeni bir arkadaşını hayal et ve çiz.", "icon": "pencil.and.outline", "points": 15 },
+  { "id": "cr_kapak", "category": "üretkenlik", "title": "Hikâye Kapağı Çiz", "description": "Sevdiğin bir hikâyenin kapağını çiz.", "icon": "book.closed.fill", "points": 15 },
+  { "id": "cr_ucurtma", "category": "üretkenlik", "title": "Uçurtma Tasarla", "description": "Kendi uçurtmanı tasarla ve renklendir.", "icon": "wind", "points": 15 },
+  { "id": "cr_gezegen", "category": "üretkenlik", "title": "Hayalî Gezegen Oluştur", "description": "Kendi gezegenini hayal et: adı, rengi, canlıları nasıl?", "icon": "moon.stars.fill", "points": 15 },
+  { "id": "cr_geridonusum", "category": "üretkenlik", "title": "Geri Dönüşümle Tasarım", "description": "Kutu, kapak gibi malzemelerle bir ürün tasarla.", "icon": "arrow.3.trianglepath", "points": 15 },
+  { "id": "cr_yaprak", "category": "üretkenlik", "title": "Üç Farklı Yaprak Bul", "description": "Doğada üç farklı yaprak bul (fotoğraf çekebilirsin).", "icon": "leaf.fill", "points": 15 },
+  { "id": "cr_mektup", "category": "üretkenlik", "title": "DODO'ya Mektup Yaz", "description": "DODO'ya kısa bir mektup yaz.", "icon": "envelope.fill", "points": 15 },
+  { "id": "cr_ruyaev", "category": "üretkenlik", "title": "Hayalindeki Evi Çiz", "description": "Hayalindeki evi tasarla ve çiz.", "icon": "house.fill", "points": 15 }
+]
