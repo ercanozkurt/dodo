@@ -6740,5 +6740,340 @@
         "points": 5
       }
     ]
+  },
+  {
+    "id": "story_gen_0001",
+    "title": "Diş Fırçasının Görevi",
+    "gradeLevel": 2,
+    "theme": "Sağlık",
+    "coverSymbol": "sparkles",
+    "completionPoints": 10,
+    "text": "Küçük Ada her sabah aynanın karşısına geçer ama dişlerini fırçalamayı sevmezdi. Bir gece rüyasında dişleri konuşmaya başladı.\n\n\"Ada, biz seni çok seviyoruz ama üstümüzde kalan yemek artıkları bizi üzüyor,\" dedi ön dişler. \"Şeker artıkları minik canavarlara, yani çürüklere davetiye çıkarıyor.\"\n\nAda korktu. \"Peki ne yapmalıyım?\" diye sordu.\n\nDişler gülümsedi: \"Sabah ve akşam, iki dakika boyunca bizi yumuşakça fırçala. Şekerli şeyleri az ye, bol su iç. Böylece hep parlak kalırız.\"\n\nAda uyandığında ilk işi banyoya koşmak oldu. O günden sonra dişlerini hiç ihmal etmedi ve gülümsemesi her zaman pırıl pırıl oldu.",
+    "questions": [
+      {
+        "id": "story_gen_0001_q1",
+        "text": "Dişleri üzen şey neydi?",
+        "options": [
+          "Su içmek",
+          "Üstlerinde kalan yemek artıkları",
+          "Gülümsemek",
+          "Uyumak"
+        ],
+        "correctOptionIndex": 1,
+        "hint": "Çürüklere ne davetiye çıkarıyordu?",
+        "explanation": "Dişlerde kalan yemek ve şeker artıkları çürüklere yol açar.",
+        "points": 5
+      },
+      {
+        "id": "story_gen_0001_q2",
+        "text": "Dişler günde kaç kez fırçalanmalı?",
+        "options": [
+          "Hiç",
+          "Sadece sabah",
+          "Sabah ve akşam",
+          "Haftada bir"
+        ],
+        "correctOptionIndex": 2,
+        "hint": "Sabah ve...",
+        "explanation": "Dişler sabah ve akşam, ikişer dakika fırçalanmalıdır.",
+        "points": 5
+      },
+      {
+        "id": "story_gen_0001_q3",
+        "text": "Dişleri korumak için ne yapmalı?",
+        "options": [
+          "Bol şeker yemek",
+          "Şekerli şeyleri az yiyip bol su içmek",
+          "Hiç su içmemek",
+          "Fırçayı sert kullanmak"
+        ],
+        "correctOptionIndex": 1,
+        "hint": "Canavarları uzak tutmak için.",
+        "explanation": "Az şeker, bol su ve düzenli fırçalama dişleri korur.",
+        "points": 5
+      },
+      {
+        "id": "story_gen_0001_q4",
+        "text": "Hikâyeden çıkardığımız ders nedir?",
+        "options": [
+          "Dişlere bakmak gereksizdir",
+          "Diş bakımı sağlığımız için önemlidir",
+          "Rüyalar gerçektir",
+          "Su zararlıdır"
+        ],
+        "correctOptionIndex": 1,
+        "hint": "Ada ne öğrendi?",
+        "explanation": "Düzenli diş bakımı sağlığımız ve gülümsememiz için önemlidir.",
+        "points": 5
+      }
+    ]
+  },
+  {
+    "id": "story_gen_0002",
+    "title": "Üç Renkli Kutu",
+    "gradeLevel": 2,
+    "theme": "Çevre",
+    "coverSymbol": "arrow.3.trianglepath",
+    "completionPoints": 10,
+    "text": "Okulun bahçesine üç renkli kutu kondu: mavi, yeşil ve sarı. Çocuklar bunların ne olduğunu merak etti.\n\nÖğretmen anlattı: \"Bunlar geri dönüşüm kutuları. Mavi kutuya kâğıtları, yeşil kutuya cam şişeleri, sarı kutuya plastikleri atıyoruz. Böylece çöpler yeniden işlenip yeni eşyalara dönüşüyor.\"\n\nDeniz şaşırdı. \"Yani eski gazetem yeni bir defter olabilir mi?\"\n\n\"Aynen öyle!\" dedi öğretmen. \"Geri dönüşüm hem ağaçları korur hem de doğamızı temiz tutar.\"\n\nO günden sonra çocuklar çöplerini ayırmaya başladı. Bahçe daha temiz, herkes daha mutluydu. Küçük bir alışkanlık, koca bir dünyayı koruyordu.",
+    "questions": [
+      {
+        "id": "story_gen_0002_q1",
+        "text": "Kâğıtlar hangi renk kutuya atılır?",
+        "options": [
+          "Sarı",
+          "Yeşil",
+          "Mavi",
+          "Kırmızı"
+        ],
+        "correctOptionIndex": 2,
+        "hint": "Öğretmen ne dedi?",
+        "explanation": "Kâğıtlar mavi kutuya atılır.",
+        "points": 5
+      },
+      {
+        "id": "story_gen_0002_q2",
+        "text": "Cam şişeler hangi kutuya atılır?",
+        "options": [
+          "Yeşil",
+          "Mavi",
+          "Sarı",
+          "Hiçbiri"
+        ],
+        "correctOptionIndex": 0,
+        "hint": "Camın rengi.",
+        "explanation": "Cam şişeler yeşil kutuya atılır.",
+        "points": 5
+      },
+      {
+        "id": "story_gen_0002_q3",
+        "text": "Geri dönüşüm ne işe yarar?",
+        "options": [
+          "Çöpü artırır",
+          "Çöpleri yeniden işleyip doğayı korur",
+          "Ağaçları keser",
+          "Bahçeyi kirletir"
+        ],
+        "correctOptionIndex": 1,
+        "hint": "Eski gazete neye dönüşebilir?",
+        "explanation": "Geri dönüşüm çöpleri yeniden kullanır ve doğayı korur.",
+        "points": 5
+      },
+      {
+        "id": "story_gen_0002_q4",
+        "text": "Hikâyenin ana fikri nedir?",
+        "options": [
+          "Çöp ayırmak gereksizdir",
+          "Küçük alışkanlıklar doğayı korur",
+          "Kutular süs içindir",
+          "Temizlik önemsizdir"
+        ],
+        "correctOptionIndex": 1,
+        "hint": "Çocuklar ne yapmaya başladı?",
+        "explanation": "Çöpleri ayırmak gibi küçük alışkanlıklar dünyamızı korur.",
+        "points": 5
+      }
+    ]
+  },
+  {
+    "id": "story_gen_0003",
+    "title": "Karıncaların Sırrı",
+    "gradeLevel": 3,
+    "theme": "Doğa ve İş Birliği",
+    "coverSymbol": "ant.fill",
+    "completionPoints": 10,
+    "text": "Mert, bahçedeki karıncaları saatlerce izleyebilirdi. Bir gün dev bir ekmek kırıntısı gördü; tek bir karınca onu kıpırdatamıyordu.\n\nAz sonra ikinci, üçüncü, derken onlarca karınca geldi. Hepsi birlikte ittirip çekerek kırıntıyı yuvalarına taşıdı.\n\n\"Demek tek başına yapamadığını arkadaşlarıyla başarıyor,\" diye düşündü Mert.\n\nDedesi yanına geldi: \"Karıncalar bize güzel bir şey öğretir. İş birliği yapınca ağır işler kolaylaşır. İnsanlar da yardımlaşınca büyük işleri başarır.\"\n\nO akşam Mert, sınıf projesinde arkadaşlarıyla görev paylaştı. İş hem çabuk bitti hem de çok eğlenceli oldu. Karıncaların sırrını öğrenmişti: birlikten kuvvet doğar.",
+    "questions": [
+      {
+        "id": "story_gen_0003_q1",
+        "text": "Tek karınca kırıntıyı neden taşıyamadı?",
+        "options": [
+          "Tembeldi",
+          "Kırıntı çok ağırdı",
+          "Yolu bilmiyordu",
+          "Uyuyordu"
+        ],
+        "correctOptionIndex": 1,
+        "hint": "Sonra ne oldu?",
+        "explanation": "Kırıntı tek karınca için çok ağırdı; birlikte taşıdılar.",
+        "points": 5
+      },
+      {
+        "id": "story_gen_0003_q2",
+        "text": "Karıncalar kırıntıyı nasıl taşıdı?",
+        "options": [
+          "Tek tek",
+          "Hep birlikte iş birliği yaparak",
+          "Hiç taşımadan",
+          "Yuvarlayarak"
+        ],
+        "correctOptionIndex": 1,
+        "hint": "Onlarca karınca geldi.",
+        "explanation": "Karıncalar iş birliği yaparak birlikte taşıdı.",
+        "points": 5
+      },
+      {
+        "id": "story_gen_0003_q3",
+        "text": "Mert bu olaydan sonra ne yaptı?",
+        "options": [
+          "Tek başına çalıştı",
+          "Projede arkadaşlarıyla görev paylaştı",
+          "Projeyi yapmadı",
+          "Karıncaları kovaladı"
+        ],
+        "correctOptionIndex": 1,
+        "hint": "Sınıf projesi.",
+        "explanation": "Mert arkadaşlarıyla iş birliği yaptı.",
+        "points": 5
+      },
+      {
+        "id": "story_gen_0003_q4",
+        "text": "Hikâyenin verdiği ders nedir?",
+        "options": [
+          "Yardımlaşmak gereksizdir",
+          "Birlikten kuvvet doğar",
+          "Karıncalar tehlikelidir",
+          "Tek başına çalışmak daha iyidir"
+        ],
+        "correctOptionIndex": 1,
+        "hint": "Karıncaların sırrı neydi?",
+        "explanation": "İş birliği yapınca zor işler kolaylaşır; birlikten kuvvet doğar.",
+        "points": 5
+      }
+    ]
+  },
+  {
+    "id": "story_gen_0004",
+    "title": "Ay'a İlk Adım",
+    "gradeLevel": 3,
+    "theme": "Uzay",
+    "coverSymbol": "moon.stars.fill",
+    "completionPoints": 10,
+    "text": "Elif geceleri Ay'ı izlemeye bayılırdı. \"Acaba oraya gidilebilir mi?\" diye sorardı hep.\n\nBabası ona anlattı: \"Yıllar önce cesur astronotlar bir roketle uzaya çıktı ve Ay'a ayak bastı. Ay'da hava yoktur, bu yüzden özel kıyafetler giyerler. Orada her şey çok hafiftir; insan zıpladığında havada uzun süre kalır.\"\n\nElif'in gözleri parladı. \"Peki Ay neden bazen küçük bazen büyük görünüyor?\"\n\n\"Aslında boyutu değişmez,\" dedi babası. \"Güneş'ten aldığı ışığın bize yansıyan kısmı değiştiği için farklı şekillerde görürüz. Buna Ay'ın evreleri denir.\"\n\nElif o gece bir astronot olmaya karar verdi. Defterine kocaman bir roket çizdi ve altına şöyle yazdı: \"Bir gün ben de Ay'a gideceğim.\"",
+    "questions": [
+      {
+        "id": "story_gen_0004_q1",
+        "text": "Ay'da astronotlar neden özel kıyafet giyer?",
+        "options": [
+          "Soğuktan",
+          "Ay'da hava olmadığı için",
+          "Güzel görünmek için",
+          "Yağmurdan"
+        ],
+        "correctOptionIndex": 1,
+        "hint": "Ay'da ne yoktur?",
+        "explanation": "Ay'da solunacak hava olmadığı için özel kıyafet giyilir.",
+        "points": 5
+      },
+      {
+        "id": "story_gen_0004_q2",
+        "text": "Ay'da insan zıpladığında ne olur?",
+        "options": [
+          "Hemen düşer",
+          "Havada uzun süre kalır",
+          "Uçup gider",
+          "Hiç zıplayamaz"
+        ],
+        "correctOptionIndex": 1,
+        "hint": "Her şey çok hafiftir.",
+        "explanation": "Ay'da her şey hafif olduğu için zıplayınca havada uzun kalınır.",
+        "points": 5
+      },
+      {
+        "id": "story_gen_0004_q3",
+        "text": "Ay neden farklı şekillerde görünür?",
+        "options": [
+          "Boyutu değiştiği için",
+          "Yansıyan ışık kısmı değiştiği için",
+          "Bulutlar yüzünden",
+          "Döndüğü için kaybolur"
+        ],
+        "correctOptionIndex": 1,
+        "hint": "Buna ne ad verilir?",
+        "explanation": "Ay'ın bize yansıyan ışıklı kısmı değiştiği için evreleri görürüz.",
+        "points": 5
+      },
+      {
+        "id": "story_gen_0004_q4",
+        "text": "Elif hikâyenin sonunda ne yapmaya karar verdi?",
+        "options": [
+          "Resim öğretmeni olmaya",
+          "Astronot olmaya",
+          "Ay'ı izlememeye",
+          "Roket satmaya"
+        ],
+        "correctOptionIndex": 1,
+        "hint": "Deftere ne yazdı?",
+        "explanation": "Elif bir gün Ay'a gitmek için astronot olmaya karar verdi.",
+        "points": 5
+      }
+    ]
+  },
+  {
+    "id": "story_gen_0005",
+    "title": "Trafik Işığının Renkleri",
+    "gradeLevel": 2,
+    "theme": "Güvenlik",
+    "coverSymbol": "figure.walk",
+    "completionPoints": 10,
+    "text": "Can, annesiyle markete giderken büyük bir kavşağa geldi. Karşıda üç gözlü bir ışık vardı: kırmızı, sarı ve yeşil.\n\n\"Anne, bu ışıklar ne işe yarıyor?\" diye sordu.\n\nAnnesi açıkladı: \"Kırmızı yanınca durup bekleriz. Sarı yanınca dikkatli oluruz, hazırlanırız. Yeşil yanınca güvenle geçeriz. Ama önce yine de sağa sola bakmayı unutmayız.\"\n\nIşık yeşile döndü. Can annesinin elini sıkıca tuttu, sağa sola baktı ve yaya geçidinden dikkatlice karşıya geçtiler.\n\n\"Demek ışıklar bizi koruyormuş,\" dedi Can gururla. Artık kurallara uymanın ne kadar önemli olduğunu çok iyi biliyordu.",
+    "questions": [
+      {
+        "id": "story_gen_0005_q1",
+        "text": "Kırmızı ışık yanınca ne yaparız?",
+        "options": [
+          "Koşarak geçeriz",
+          "Durup bekleriz",
+          "Geçiş için hazırlanırız",
+          "Geri döneriz"
+        ],
+        "correctOptionIndex": 1,
+        "hint": "Kırmızı ne demek?",
+        "explanation": "Kırmızı ışıkta durup bekleriz.",
+        "points": 5
+      },
+      {
+        "id": "story_gen_0005_q2",
+        "text": "Yeşil ışık yanınca ne yaparız?",
+        "options": [
+          "Bekleriz",
+          "Dikkatlice ve güvenle geçeriz",
+          "Dururuz",
+          "Koşarız"
+        ],
+        "correctOptionIndex": 1,
+        "hint": "Hangi renkte geçilir?",
+        "explanation": "Yeşil ışıkta, sağa sola bakıp güvenle geçeriz.",
+        "points": 5
+      },
+      {
+        "id": "story_gen_0005_q3",
+        "text": "Karşıdan karşıya geçerken nereyi kullanmalıyız?",
+        "options": [
+          "Yolun ortasını",
+          "Yaya geçidini",
+          "Çimleri",
+          "Köprü altını"
+        ],
+        "correctOptionIndex": 1,
+        "hint": "Can nereden geçti?",
+        "explanation": "Karşıya yaya geçidinden geçmeliyiz.",
+        "points": 5
+      },
+      {
+        "id": "story_gen_0005_q4",
+        "text": "Hikâyenin ana fikri nedir?",
+        "options": [
+          "Kurallar gereksizdir",
+          "Trafik kurallarına uymak bizi korur",
+          "Işıklar süs içindir",
+          "Koşarak geçmek güvenlidir"
+        ],
+        "correctOptionIndex": 1,
+        "hint": "Işıklar ne yapıyormuş?",
+        "explanation": "Trafik kurallarına uymak güvenliğimiz için önemlidir.",
+        "points": 5
+      }
+    ]
   }
 ]
